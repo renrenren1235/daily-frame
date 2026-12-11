@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오늘의 사진가</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600&family=Noto+Serif+JP:wght@300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0e0d0c;
+    --ink: #ece6dc;
+    --muted: #9a9286;
+    --faint: #5c574f;
+    --accent: #c9b48a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; background: var(--bg); color: var(--ink); overflow: hidden; cursor: none; }
+  body { font-family: "Noto Serif KR", serif; font-weight: 300; }
+
+  .frame { position: fixed; inset: 0; display: grid; grid-template-columns: 1fr 30vw; transition: transform 4s ease; }
+
+  /* photo stage */
+  .stage { position: relative; overflow: hidden; }
+  .slide { position: absolute; inset: 5vh 3vw 5vh 4vw; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; transition: opacity 3s ease; }
+  .slide.on { opacity: 1; }
+  .slide img { max-width: 100%; max-height: calc(100% - 4vh); object-fit: contain; box-shadow: 0 2vh 6vh rgba(0,0,0,.6); }
+  .slide .cap { margin-top: 1.6vh; font-size: 1.35vh; letter-spacing: .08em; color: var(--muted); text-align: center; }
+
+  /* info panel */
+  .panel { padding: 7vh 3.4vw 6vh 2vw; display: flex; flex-direction: column; border-left: 1px solid #23211e; }
+  .date { font-size: 1.4vh; letter-spacing: .3em; color: var(--faint); text-transform: uppercase; }
+  .kicker { margin-top: 4vh; font-size: 1.5vh; letter-spacing: .25em; color: var(--accent); }
+  h1 { margin-top: 1.6vh; font-size: 4.6vh; font-weight: 400; line-height: 1.25; }
+  .names { margin-top: 1vh; font-size: 1.8vh; color: var(--muted); letter-spacing: .05em; }
+  .names .ja { font-family: "Noto Serif JP", serif; margin-left: .6em; }
+  .tagline { margin-top: 3.4vh; font-size: 2.2vh; line-height: 1.7; font-weight: 400; }
+  .intro { margin-top: 2.2vh; font-size: 1.75vh; line-height: 1.95; color: #cfc8bc; }
+  .why { margin-top: 2.6vh; padding-top: 2.2vh; border-top: 1px solid #2a2824; font-size: 1.6vh; line-height: 1.9; color: var(--muted); }
+  .why b { display: block; font-weight: 400; color: var(--accent); font-size: 1.3vh; letter-spacing: .2em; margin-bottom: .8vh; }
+  .works { margin-top: 2.2vh; font-size: 1.5vh; line-height: 1.9; color: var(--muted); }
+  .spacer { flex: 1; }
+  .foot { font-size: 1.25vh; line-height: 1.8; color: var(--faint); }
+  .foot .poem { color: var(--muted); }
+  .clock { font-size: 3vh; color: var(--faint); letter-spacing: .1em; margin-bottom: 1.4vh; font-weight: 300; }
+
+  /* no-image fallback */
+  .typo { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; flex-direction: column; text-align: center; padding: 10vh; }
+  .typo.on { display: flex; }
+  .typo .big { font-size: 9vh; font-weight: 300; line-height: 1.2; }
+  .typo .small { margin-top: 3vh; font-size: 2vh; color: var(--muted); }
+
+  .loading { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--faint); font-size: 2vh; letter-spacing: .3em; }
+</style>
+</head>
+<body>
+<div class="loading" id="loading">LOADING</div>
+<div class="frame" id="frame" hidden>
+  <div class="stage" id="stage">
+    <div class="typo" id="typo"><div class="big" id="typoName"></div><div class="small" id="typoWorks"></div></div>
+  </div>
+  <aside class="panel">
+    <div class="date" id="date"></div>
+    <div class="kicker">오늘의 사진가</div>
+    <h1 id="name"></h1>
+    <div class="names"><span id="nameEn"></span><span class="ja" id="nameJa"></span></div>
+    <p class="tagline" id="tagline"></p>
+    <p class="intro" id="intro"></p>
+    <div class="why"><b>왜 오늘 이 사람인가</b><span id="why"></span></div>
+    <div class="works" id="works"></div>
+    <div class="spacer"></div>
+    <div class="clock" id="clock"></div>
+    <div class="foot" id="foot"></div>
+  </aside>
+</div>
+
+<script>
+const SLIDE_SECONDS = 75;          // 사진 한 장이 머무는 시간
+const RELOAD_MINUTES = 30;         // 새 콘텐츠 확인 주기
+
+const $ = id => document.getElementById(id);
+const params = new URLSearchParams(location.search);
+const dataUrl = params.get('date')
+  ? `data/archive/${params.get('date')}.json`
+  : `data/today.json?t=${Date.now()}`;
+
+function fmtDate(iso) {
+  const d = new Date(iso + 'T00:00:00');
+  const w = ['일','월','화','수','목','금','토'][d.getDay()];
+  return `${d.getFullYear()}. ${d.getMonth()+1}. ${d.getDate()} ${w}요일`;
+}
+
+function tick() {
+  const n = new Date();
+  $('clock').textContent = String(n.getHours()).padStart(2,'0') + ':' + String(n.getMinutes()).padStart(2,'0');
+}
+
+function startSlides(images) {
+  const stage = $('stage');
+  const slides = images.map(im => {
+    const s = document.createElement('figure');
+    s.className = 'slide';
+    const img = new Image();
+    img.referrerPolicy = 'no-referrer-when-downgrade';
+    img.alt = im.title || '';
+    img.src = im.src;
+    const cap = document.createElement('figcaption');
+    cap.className = 'cap';
+    cap.textContent = [im.title, im.year, im.credit].filter(Boolean).join('  ·  ');
+    s.append(img, cap);
+    s._img = img;
+    stage.appendChild(s);
+    return s;
+  });
+
+  let ok = [];
+  let i = -1;
+  const show = () => {
+    ok = slides.filter(s => s._img.complete && s._img.naturalWidth > 0);
+    if (!ok.length) { $('typo').classList.add('on'); return; }
+    $('typo').classList.remove('on');
+    slides.forEach(s => s.classList.remove('on'));
+    i = (i + 1) % ok.length;
+    ok[i].classList.add('on');
+  };
+  // 첫 사진은 로드되는 즉시 보여주기
+  let started = false;
+  slides.forEach(s => s._img.addEventListener('load', () => { if (!started) { started = true; show(); } }));
+  setTimeout(() => { if (!started) { started = true; show(); } }, 8000);
+  setInterval(show, SLIDE_SECONDS * 1000);
+}
+
+async function main() {
+  let data;
+  try {
+    const r = await fetch(dataUrl, { cache: 'no-store' });
+    data = await r.json();
+  } catch (e) {
+    $('loading').textContent = '잠시 후 다시 시도합니다';
+    setTimeout(() => location.reload(), 60000);
+    return;
+  }
+  const p = data.photographer;
+  $('date').textContent = fmtDate(data.date);
+  $('name').textContent = p.name_ko;
+  $('nameEn').textContent = p.name_en + (p.born ? `  (${p.born})` : '');
+  $('nameJa').textContent = p.name_ja || '';
+  $('tagline').textContent = p.tagline || '';
+  $('intro').textContent = p.intro || '';
+  $('why').textContent = p.why || '';
+  $('works').textContent = (p.key_works && p.key_works.length) ? '대표 작업 — ' + p.key_works.join(' · ') : '';
+  const lit = data.literature;
+  $('foot').innerHTML = '';
+  if (lit) {
+    const span = document.createElement('div');
+    span.className = 'poem';
+    span.textContent = `오늘의 문학 — 「${lit.title}」 ${lit.author}`;
+    $('foot').appendChild(span);
+  }
+  if (p.source_note) {
+    const s = document.createElement('div');
+    s.textContent = p.source_note;
+    $('foot').appendChild(s);
+  }
+  $('typoName').textContent = p.name_ko;
+  $('typoWorks').textContent = (p.key_works || []).join(' · ');
+
+  $('loading').remove();
+  $('frame').hidden = false;
+  startSlides(p.images || []);
+  tick(); setInterval(tick, 10000);
+
+  // 화면 잔상 방지: 한 시간마다 아주 조금씩 위치 이동
+  let k = 0;
+  setInterval(() => { k = (k + 1) % 4; const o = [[0,0],[6,4],[-5,6],[4,-5]][k]; $('frame').style.transform = `translate(${o[0]}px, ${o[1]}px)`; }, 3600 * 1000);
+}
+
+main();
+if (!params.get('date')) setTimeout(() => location.reload(), RELOAD_MINUTES * 60 * 1000);
+</script>
+</body>
+</html>
