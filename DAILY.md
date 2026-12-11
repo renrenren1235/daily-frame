@@ -31,8 +31,7 @@
 
 ### 사진 주소 찾기
 - 사진은 **저장소에 복사하지 않는다.** 원래 사이트의 이미지 주소를 그대로 걸고(핫링크), 출처를 밝힌다.
-- 이 환경의 네트워크에서 열리는 사이트: rinkokawauchi.com, www.moriyamadaido.com, www.yanagimiwa.net, www.takaishiigallery.com, mizuma-art.co.jp, www.yanceyrichardson.com, rosegallery.net, shashasha.co, collections.eastman.org, asia.si.edu, collections.artsmia.org, www.sfmoma.org, www.moma.org, ocula.com, api.artic.edu, www.artic.edu, collectionapi.metmuseum.org, www.metmuseum.org, www.bulgergallery.com, artplatform.go.jp.
-  WebSearch로 작가의 공식 사이트나 갤러리 페이지를 찾은 뒤 `curl`로 페이지를 받아 작품 이미지 주소를 뽑는다. 위 목록에 없는 사이트는 막혀 있으니, 목록 안에서 찾는다.
+- 인터넷은 모두 열려 있다. WebSearch로 작가의 공식 사이트, 갤러리, 미술관 소장품 페이지를 찾은 뒤 `curl -sL`로 페이지를 받아 작품 이미지 주소를 뽑는다. 미술관 API(api.artic.edu, collectionapi.metmuseum.org 등)도 쓸 수 있다.
 - 이미지마다 다른 사이트에서 걸어도 열리는지 확인한다:
   `curl -s -o /dev/null -e https://renrenren1235.github.io/ -w "%{http_code} %{content_type}" <주소>` → `200`과 `image/...`가 나와야 한다.
 - 로고, 아이콘, 전시장 설치 사진, 책 표지는 빼고 **작품 사진만** 4~8장 고른다. 가로 짧은 변이 600px 이상인 것을 우선한다.
