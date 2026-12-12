@@ -169,9 +169,15 @@ async function main() {
   $('loading').remove();
   $('frame').hidden = false;
   // 글이 길면 오른쪽 패널을 조금씩 줄여서 화면에 맞추기
-  const panel = document.querySelector('.panel');
-  let z = 1;
-  while (panel.scrollHeight > panel.clientHeight + 1 && z > 0.7) { z -= 0.02; panel.style.zoom = z; }
+  const fitPanel = () => {
+    const panel = document.querySelector('.panel');
+    panel.style.zoom = 1;
+    const over = panel.scrollHeight / panel.clientHeight;
+    if (over > 1) panel.style.zoom = Math.max(0.6, 0.98 / over);
+  };
+  fitPanel();
+  document.fonts && document.fonts.ready.then(fitPanel);
+  window.addEventListener('resize', fitPanel);
   startSlides(p.images || []);
   tick(); setInterval(tick, 10000);
 
