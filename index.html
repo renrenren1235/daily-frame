@@ -29,7 +29,7 @@
   .slide .cap { margin-top: 1.6vh; font-size: 1.35vh; letter-spacing: .08em; color: var(--muted); text-align: center; }
 
   /* info panel */
-  .panel { padding: 7vh 3.4vw 6vh 2vw; display: flex; flex-direction: column; border-left: 1px solid #23211e; }
+  .panel { padding: 7vh 3.4vw 5vh 2vw; display: flex; flex-direction: column; border-left: 1px solid #23211e; overflow: hidden; }
   .date { font-size: 1.4vh; letter-spacing: .3em; color: var(--faint); text-transform: uppercase; }
   .kicker { margin-top: 4vh; font-size: 1.5vh; letter-spacing: .25em; color: var(--accent); }
   h1 { margin-top: 1.6vh; font-size: 4.6vh; font-weight: 400; line-height: 1.25; }
@@ -168,6 +168,10 @@ async function main() {
 
   $('loading').remove();
   $('frame').hidden = false;
+  // 글이 길면 오른쪽 패널을 조금씩 줄여서 화면에 맞추기
+  const panel = document.querySelector('.panel');
+  let z = 1;
+  while (panel.scrollHeight > panel.clientHeight + 1 && z > 0.7) { z -= 0.02; panel.style.zoom = z; }
   startSlides(p.images || []);
   tick(); setInterval(tick, 10000);
 

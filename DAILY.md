@@ -14,7 +14,7 @@
 3. 아래 규칙대로 **사진가**를 고르고 사진 주소를 찾는다.
 4. 아래 규칙대로 **문학**을 고른다.
 5. `data/today.json`을 쓰고, 같은 내용을 `data/archive/<날짜>.json`에 복사하고, `data/history.json`에 한 줄을 더한다.
-6. `python3 -c "import json;json.load(open('data/today.json'))"`로 JSON이 맞는지 확인한다.
+6. `python3 -c "import json;json.load(open('data/today.json'))"`로 JSON이 맞는지 확인하고, `node tools/check-images.js`로 사진이 보이는지 확인한다.
 7. `main` 브랜치에 커밋하고 푸시한다. 커밋 메시지: `Daily: <날짜> <사진가 영문명> / <작품 제목>`.
 
 ## 사진가
@@ -32,8 +32,7 @@
 ### 사진 주소 찾기
 - 사진은 **저장소에 복사하지 않는다.** 원래 사이트의 이미지 주소를 그대로 걸고(핫링크), 출처를 밝힌다.
 - 인터넷은 모두 열려 있다. WebSearch로 작가의 공식 사이트, 갤러리, 미술관 소장품 페이지를 찾은 뒤 `curl -sL`로 페이지를 받아 작품 이미지 주소를 뽑는다. 미술관 API(api.artic.edu, collectionapi.metmuseum.org 등)도 쓸 수 있다.
-- 이미지마다 다른 사이트에서 걸어도 열리는지 확인한다:
-  `curl -s -o /dev/null -e https://renrenren1235.github.io/ -w "%{http_code} %{content_type}" <주소>` → `200`과 `image/...`가 나와야 한다.
+- 이미지가 **실제 브라우저에서 보이는지** 꼭 확인한다. curl로 200이 나와도 브라우저에서는 막히는 사이트가 많다(예: www.artic.edu 이미지는 다른 사이트에서 띄우면 차단됨). `data/today.json`을 쓴 뒤 `node tools/check-images.js`를 실행해서 `FAIL`인 사진은 빼고, `OK`가 3장 이상이어야 한다.
 - 로고, 아이콘, 전시장 설치 사진, 책 표지는 빼고 **작품 사진만** 4~8장 고른다. 가로 짧은 변이 600px 이상인 것을 우선한다.
 - 확인된 사진이 3장 미만이면 다른 사진가를 고른다.
 
