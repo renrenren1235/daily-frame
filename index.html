@@ -25,7 +25,7 @@
   .stage { position: relative; overflow: hidden; }
   .slide { position: absolute; inset: 5vh 3vw 5vh 4vw; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; transition: opacity 3s ease; }
   .slide.on { opacity: 1; }
-  .slide img { max-width: 100%; max-height: calc(100% - 4vh); object-fit: contain; box-shadow: 0 2vh 6vh rgba(0,0,0,.6); }
+  .slide img { width: 100%; height: calc(100% - 4vh); object-fit: contain; filter: drop-shadow(0 2vh 4vh rgba(0,0,0,.6)); }
   .slide .cap { margin-top: 1.6vh; font-size: 1.35vh; letter-spacing: .08em; color: var(--muted); text-align: center; }
 
   /* info panel */
