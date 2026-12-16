@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-17",
+  "issue": 6,
+  "photographer": {
+    "name_ko": "기타노 겐",
+    "name_en": "Ken Kitano",
+    "name_ja": "北野謙",
+    "born": "1968–",
+    "group": "staged",
+    "tagline": "수십 명의 얼굴을 한 장에 겹치고, 하루를 한 장에 담는다.",
+    "intro": "도쿄에서 태어났다. 대표작 「Our Face」에서는 같은 무리에 속한 사람들, 예컨대 하라주쿠의 소녀 43명이나 요양원 노인 55명의 초상을 암실에서 한 장의 인화지에 하나씩 겹쳐 인화한다. 그러면 누구도 아닌, 동시에 모두인 얼굴이 떠오른다. 「One Day」에서는 셔터를 해 뜰 때부터 해 질 때까지 열어 두어, 하루 동안 지나간 해의 길을 한 장에 남긴다.",
+    "why": "오늘은 목록 밖의 새 사진가예요. 사와다 도모코가 혼자 수백 명으로 분장해 '나는 누구인가'를 물었다면, 기타노 겐은 수백 명을 하나로 겹쳐 '우리는 누구인가'를 묻는다. 야나기 미와 계열의 연출·개념 사진이 다른 방향으로 뻗은 경우다.",
+    "key_works": [
+      "Our Face",
+      "One Day",
+      "Day Light / Watching the Moon"
+    ],
+    "images": [
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/49afcbf3fedcae6b942b20396d03212ej/rosegallery-ken-kitano-sunrise-to-sunset-mt.-fuji-yamanashi-from-the-series-one-day-2007.jpg",
+        "title": "Sunrise to Sunset, Mt. Fuji, from \"One Day\"",
+        "year": "2007",
+        "credit": "© Ken Kitano / ROSEGALLERY",
+        "source": "https://rosegallery.net/artists/44-ken-kitano/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/b4c16ca8ecdd02fb4d858f9eb2d24b6cj/rosegallery-ken-kitano-43-girls-in-harajuku-the-fashion-district-for-the-youth-2000-2002-harajuku-tokyo-from-the-series-our-face-2002.jpg",
+        "title": "43 Girls in Harajuku, from \"Our Face\"",
+        "year": "2002",
+        "credit": "© Ken Kitano / ROSEGALLERY",
+        "source": "https://rosegallery.net/artists/44-ken-kitano/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/f7265982eb8315fa60180a03181d3616j/rosegallery-ken-kitano-morning-to-evening-sumida-river-tokyo-from-the-series-one-day-2007.jpg",
+        "title": "Morning to Evening, Sumida River, from \"One Day\"",
+        "year": "2007",
+        "credit": "© Ken Kitano / ROSEGALLERY",
+        "source": "https://rosegallery.net/artists/44-ken-kitano/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/f89785e2aa1de77a806ed25655dbf069j/rosegallery-ken-kitano-piling-portraits-of-55-people-staying-at-nursing-homes-for-the-aged-in-tokyo-and-chiba-from-the-series-our-face-2004.jpg",
+        "title": "55 People at Nursing Homes, Tokyo and Chiba, from \"Our Face\"",
+        "year": "2004",
+        "credit": "© Ken Kitano / ROSEGALLERY",
+        "source": "https://rosegallery.net/artists/44-ken-kitano/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/dc9d89839c930088ca7d2634a113ca15j/rosegallery-ken-kitano-sunrise-to-sunset-the-seto-inland-sea-okayama-from-the-series-one-day-2008.jpg",
+        "title": "Sunrise to Sunset, Seto Inland Sea, from \"One Day\"",
+        "year": "2008",
+        "credit": "© Ken Kitano / ROSEGALLERY",
+        "source": "https://rosegallery.net/artists/44-ken-kitano/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/273ffb51e29ef53b19b6eaa559671adbj/rosegallery-ken-kitano-34-girls-cosplaying-as-japanese-anime-characters-april-18-2009-outdoor-comic-book-market-taipei-taiwan-from-the-series-our-face-2009.jpg",
+        "title": "34 Girls Cosplaying, Taipei, from \"Our Face\"",
+        "year": "2009",
+        "credit": "© Ken Kitano / ROSEGALLERY",
+        "source": "https://rosegallery.net/artists/44-ken-kitano/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/483b237abb13ccf05754e63edbc8cd1aj/rosegallery-ken-kitano-newport-beach-ca-from-the-watching-the-moon-works-2013.jpg",
+        "title": "Newport Beach, from \"Watching the Moon\"",
+        "year": "2013",
+        "credit": "© Ken Kitano / ROSEGALLERY",
+        "source": "https://rosegallery.net/artists/44-ken-kitano/works/"
+      }
+    ],
+    "links": [
+      {
+        "label": "ROSEGALLERY",
+        "url": "https://rosegallery.net/artists/44-ken-kitano/works/"
+      }
+    ],
+    "source_note": "사진 출처: ROSEGALLERY (rosegallery.net)"
+  },
+  "literature": {
+    "kind": "목요일의 시 · 고전 시가(시조)",
+    "form": "poem",
+    "title": "시조 두 수",
+    "author": "황진이",
+    "author_years": "16세기",
+    "year": "",
+    "text": "동짓달 기나긴 밤을 한 허리를 베어 내어\n춘풍 이불 아래 서리서리 넣었다가\n어론 님 오신 날 밤이거든 구비구비 펴리라\n\n\n청산리 벽계수야 수이 감을 자랑 마라\n일도창해하면 다시 오기 어려우니\n명월이 만공산하니 쉬어 간들 어떠리",
+    "source_note": "조선 시대 시조. 현대 맞춤법에 가깝게 옮긴 표기입니다. 저작권 보호 기간이 끝난 작품입니다.",
+    "notes": [
+      "첫 수: 한겨울(동짓달)의 긴 밤을 한 토막 잘라 봄바람 이불 속에 둘둘 말아 두었다가, 님이 오시는 날 밤에 굽이굽이 펴서 그 밤을 길게 늘이겠다는 뜻이에요. 보이지 않는 '시간'을 옷감처럼 자르고 접어요.",
+      "'서리서리'(둘둘 감아서)와 '구비구비'(굽이굽이)는 소리만으로도 감고 펴는 동작이 느껴지는 말이에요.",
+      "둘째 수: '벽계수(푸른 시냇물)'는 실제로 그 이름을 가진 왕족을 가리키는 말장난이기도 해요. '명월(밝은 달)'은 황진이 자신의 기생 이름이에요. 한 번 바다로 가면 못 돌아오니 쉬어 가라는, 재치 있는 유혹이에요.",
+      "오늘 TV의 기타노 겐은 하루를 한 장에 접어 넣어요. 황진이가 긴 밤을 잘라 접어 두듯이요."
+    ],
+    "question": "하루 중 '한 허리를 베어 내어' 아껴 두었다가 나중에 펴 보고 싶은 시간은 언제인가요?",
+    "term": {
+      "word": "시조(時調)",
+      "meaning": "고려 말부터 내려온 우리 고유의 정형시. 초장·중장·종장 세 줄로 되어 있고, 종장의 첫마디는 꼭 세 글자예요('어론 님', '명월이')."
+    },
+    "further": [
+      {
+        "title": "「이화에 월백하고」",
+        "author": "이조년",
+        "why": "배꽃과 달빛과 봄밤. 가장 아름다운 시조 가운데 하나로 꼽혀요."
+      },
+      {
+        "title": "「어부사시사」",
+        "author": "윤선도",
+        "why": "사계절 바다 위의 어부 노래 40수. 시조가 얼마나 리듬감 있는지 느껴져요."
+      },
+      {
+        "title": "『황진이』",
+        "author": "홍석중",
+        "why": "황진이를 주인공으로 한 장편소설. 북한 작가로는 처음으로 남한의 만해문학상을 받았어요."
+      }
+    ]
+  }
+}

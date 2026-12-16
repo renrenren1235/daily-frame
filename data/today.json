@@ -1,116 +1,114 @@
 {
-  "date": "2026-12-16",
-  "issue": 5,
+  "date": "2026-12-17",
+  "issue": 6,
   "photographer": {
-    "name_ko": "후카세 마사히사",
-    "name_en": "Masahisa Fukase",
-    "name_ja": "深瀬昌久",
-    "born": "1934–2012",
-    "group": "provoke",
-    "tagline": "까마귀를 찍었지만, 사실은 자신의 외로움을 찍었다.",
-    "intro": "홋카이도의 사진관 집 아들로 태어났다. 아내 요코, 가족, 고양이 사스케처럼 가장 가까운 것들을 집요하게 찍었다. 아내와 헤어진 1970년대 중반, 고향 홋카이도로 가는 기차 안에서 까마귀를 찍기 시작해 10년을 이어 갔고, 그것이 사진집 『까마귀(鴉)』가 되었다. 2010년 영국 사진 잡지가 지난 25년 최고의 사진집으로 꼽은 책이다.",
-    "why": "모리야마 다이도와 같은 시대, 같은 거친 흑백을 썼지만 시선이 거리가 아니라 자기 안쪽을 향한다. 모리야마의 「개」와 후카세의 「까마귀」를 나란히 놓고 보면, 둘 다 동물을 빌려 자기 자신을 찍었다는 걸 알 수 있다.",
+    "name_ko": "기타노 겐",
+    "name_en": "Ken Kitano",
+    "name_ja": "北野謙",
+    "born": "1968–",
+    "group": "staged",
+    "tagline": "수십 명의 얼굴을 한 장에 겹치고, 하루를 한 장에 담는다.",
+    "intro": "도쿄에서 태어났다. 대표작 「Our Face」에서는 같은 무리에 속한 사람들, 예컨대 하라주쿠의 소녀 43명이나 요양원 노인 55명의 초상을 암실에서 한 장의 인화지에 하나씩 겹쳐 인화한다. 그러면 누구도 아닌, 동시에 모두인 얼굴이 떠오른다. 「One Day」에서는 셔터를 해 뜰 때부터 해 질 때까지 열어 두어, 하루 동안 지나간 해의 길을 한 장에 남긴다.",
+    "why": "오늘은 목록 밖의 새 사진가예요. 사와다 도모코가 혼자 수백 명으로 분장해 '나는 누구인가'를 물었다면, 기타노 겐은 수백 명을 하나로 겹쳐 '우리는 누구인가'를 묻는다. 야나기 미와 계열의 연출·개념 사진이 다른 방향으로 뻗은 경우다.",
     "key_works": [
-      "鴉 Ravens",
-      "洋子 Yoko",
-      "家族 Family",
-      "サスケ Sasuke",
-      "ブクブク Bukubuku"
+      "Our Face",
+      "One Day",
+      "Day Light / Watching the Moon"
     ],
     "images": [
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/68b498760ed927cf88425ae70f6b0657j/michaelhoppengallery-masahisa-fukase-erimo-cape-from-the-solitude-of-ravens-1976.jpg",
-        "title": "Erimo Cape, from \"The Solitude of Ravens\"",
-        "year": "1976",
-        "credit": "© Masahisa Fukase / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/162-masahisa-fukase/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/49afcbf3fedcae6b942b20396d03212ej/rosegallery-ken-kitano-sunrise-to-sunset-mt.-fuji-yamanashi-from-the-series-one-day-2007.jpg",
+        "title": "Sunrise to Sunset, Mt. Fuji, from \"One Day\"",
+        "year": "2007",
+        "credit": "© Ken Kitano / ROSEGALLERY",
+        "source": "https://rosegallery.net/artists/44-ken-kitano/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/943b421fd112a154a9208e6789c29f79j/michaelhoppengallery-masahisa-fukase-kanazawa-from-solitude-of-ravens-1977.jpg",
-        "title": "Kanazawa, from \"The Solitude of Ravens\"",
-        "year": "1977",
-        "credit": "© Masahisa Fukase / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/162-masahisa-fukase/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/b4c16ca8ecdd02fb4d858f9eb2d24b6cj/rosegallery-ken-kitano-43-girls-in-harajuku-the-fashion-district-for-the-youth-2000-2002-harajuku-tokyo-from-the-series-our-face-2002.jpg",
+        "title": "43 Girls in Harajuku, from \"Our Face\"",
+        "year": "2002",
+        "credit": "© Ken Kitano / ROSEGALLERY",
+        "source": "https://rosegallery.net/artists/44-ken-kitano/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/ed34358dd9c4243a1afd6e080547142cj/michaelhoppengallery-masahisa-fukase-otaru-from-the-solitude-of-ravens-1975.jpg",
-        "title": "Otaru, from \"The Solitude of Ravens\"",
-        "year": "1975",
-        "credit": "© Masahisa Fukase / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/162-masahisa-fukase/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/f7265982eb8315fa60180a03181d3616j/rosegallery-ken-kitano-morning-to-evening-sumida-river-tokyo-from-the-series-one-day-2007.jpg",
+        "title": "Morning to Evening, Sumida River, from \"One Day\"",
+        "year": "2007",
+        "credit": "© Ken Kitano / ROSEGALLERY",
+        "source": "https://rosegallery.net/artists/44-ken-kitano/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/a78dbc0d00b9d51cadfc492c1f067d8dj/michaelhoppengallery-masahisa-fukase-nayoro-from-the-solitude-of-ravens-1977.jpg",
-        "title": "Nayoro, from \"The Solitude of Ravens\"",
-        "year": "1977",
-        "credit": "© Masahisa Fukase / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/162-masahisa-fukase/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/f89785e2aa1de77a806ed25655dbf069j/rosegallery-ken-kitano-piling-portraits-of-55-people-staying-at-nursing-homes-for-the-aged-in-tokyo-and-chiba-from-the-series-our-face-2004.jpg",
+        "title": "55 People at Nursing Homes, Tokyo and Chiba, from \"Our Face\"",
+        "year": "2004",
+        "credit": "© Ken Kitano / ROSEGALLERY",
+        "source": "https://rosegallery.net/artists/44-ken-kitano/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/4a5553d650b18f31e70ac134a4e3eee9j/michaelhoppengallery-masahisa-fukase-from-window-1974.jpg",
-        "title": "From Window",
-        "year": "1974",
-        "credit": "© Masahisa Fukase / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/162-masahisa-fukase/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/dc9d89839c930088ca7d2634a113ca15j/rosegallery-ken-kitano-sunrise-to-sunset-the-seto-inland-sea-okayama-from-the-series-one-day-2008.jpg",
+        "title": "Sunrise to Sunset, Seto Inland Sea, from \"One Day\"",
+        "year": "2008",
+        "credit": "© Ken Kitano / ROSEGALLERY",
+        "source": "https://rosegallery.net/artists/44-ken-kitano/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/743b681c905d5274b2256e74f5d315ebj/michaelhoppengallery-masahisa-fukase-family-1972-1973.jpg",
-        "title": "Family",
-        "year": "1972–73",
-        "credit": "© Masahisa Fukase / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/162-masahisa-fukase/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/273ffb51e29ef53b19b6eaa559671adbj/rosegallery-ken-kitano-34-girls-cosplaying-as-japanese-anime-characters-april-18-2009-outdoor-comic-book-market-taipei-taiwan-from-the-series-our-face-2009.jpg",
+        "title": "34 Girls Cosplaying, Taipei, from \"Our Face\"",
+        "year": "2009",
+        "credit": "© Ken Kitano / ROSEGALLERY",
+        "source": "https://rosegallery.net/artists/44-ken-kitano/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/03a49b7343c57cd3816a55ea7399d356j/michaelhoppengallery-masahisa-fukase-sasuke-my-dear-cat-1978.jpg",
-        "title": "Sasuke, My Dear Cat",
-        "year": "1978",
-        "credit": "© Masahisa Fukase / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/162-masahisa-fukase/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/483b237abb13ccf05754e63edbc8cd1aj/rosegallery-ken-kitano-newport-beach-ca-from-the-watching-the-moon-works-2013.jpg",
+        "title": "Newport Beach, from \"Watching the Moon\"",
+        "year": "2013",
+        "credit": "© Ken Kitano / ROSEGALLERY",
+        "source": "https://rosegallery.net/artists/44-ken-kitano/works/"
       }
     ],
     "links": [
       {
-        "label": "Michael Hoppen Gallery",
-        "url": "https://www.michaelhoppengallery.com/artists/162-masahisa-fukase/works/"
+        "label": "ROSEGALLERY",
+        "url": "https://rosegallery.net/artists/44-ken-kitano/works/"
       }
     ],
-    "source_note": "사진 출처: Michael Hoppen Gallery (michaelhoppengallery.com)"
+    "source_note": "사진 출처: ROSEGALLERY (rosegallery.net)"
   },
   "literature": {
-    "kind": "수요일의 산문 · 한국 단편소설 한 대목",
-    "form": "prose",
-    "title": "메밀꽃 필 무렵",
-    "author": "이효석",
-    "author_years": "1907–1942",
-    "year": "1936",
-    "text": "이지러는 졌으나 보름을 가제 지난 달은 부드러운 빛을 흐뭇이 흘리고 있다. 대화까지는 칠십 리의 밤길, 고개를 둘이나 넘고 개울을 하나 건너고 벌판과 산길을 걸어야 된다. 길은 지금 긴 산허리에 걸려 있다. 밤중을 지난 무렵인지 죽은 듯이 고요한 속에서 짐승 같은 달의 숨소리가 손에 잡힐 듯이 들리며, 콩포기와 옥수수 잎새가 한층 달에 푸르게 젖었다. 산허리는 온통 메밀밭이어서 피기 시작한 꽃이 소금을 뿌린 듯이 흐뭇한 달빛에 숨이 막힐 지경이다. 붉은 대궁이 향기같이 애잔하고 나귀들의 걸음도 시원하다. 길이 좁은 까닭에 세 사람은 나귀를 타고 외줄로 늘어섰다. 방울 소리가 시원스럽게 딸랑딸랑 메밀밭께로 흘러간다.",
-    "source_note": "『조광』(1936) 발표. 저작권 보호 기간이 끝난 작품입니다. 소설 중간, 세 사람이 밤길을 걷는 장면.",
+    "kind": "목요일의 시 · 고전 시가(시조)",
+    "form": "poem",
+    "title": "시조 두 수",
+    "author": "황진이",
+    "author_years": "16세기",
+    "year": "",
+    "text": "동짓달 기나긴 밤을 한 허리를 베어 내어\n춘풍 이불 아래 서리서리 넣었다가\n어론 님 오신 날 밤이거든 구비구비 펴리라\n\n\n청산리 벽계수야 수이 감을 자랑 마라\n일도창해하면 다시 오기 어려우니\n명월이 만공산하니 쉬어 간들 어떠리",
+    "source_note": "조선 시대 시조. 현대 맞춤법에 가깝게 옮긴 표기입니다. 저작권 보호 기간이 끝난 작품입니다.",
     "notes": [
-      "장돌뱅이(장을 돌아다니며 물건을 파는 사람) 허생원이 동료들과 봉평장에서 대화장으로 밤새 걸어가는 장면이에요. 허생원은 이 길에서 평생 잊지 못한 하룻밤 이야기를 꺼내요.",
-      "'소금을 뿌린 듯이'는 한국 소설에서 가장 유명한 비유 가운데 하나예요. 달빛 아래 하얀 메밀꽃이 눈앞에 그려지죠.",
-      "'짐승 같은 달의 숨소리'처럼, 이 대목은 눈(달빛), 귀(방울 소리), 코(향기)를 한꺼번에 깨워요. 소설인데 시처럼 읽히는 이유예요.",
-      "오늘 TV의 후카세 마사히사도 밤의 홋카이도를 떠돌며 까마귀를 찍었어요. 길 위를 떠도는 외로운 사람의 눈이라는 점에서 허생원과 닮았어요."
+      "첫 수: 한겨울(동짓달)의 긴 밤을 한 토막 잘라 봄바람 이불 속에 둘둘 말아 두었다가, 님이 오시는 날 밤에 굽이굽이 펴서 그 밤을 길게 늘이겠다는 뜻이에요. 보이지 않는 '시간'을 옷감처럼 자르고 접어요.",
+      "'서리서리'(둘둘 감아서)와 '구비구비'(굽이굽이)는 소리만으로도 감고 펴는 동작이 느껴지는 말이에요.",
+      "둘째 수: '벽계수(푸른 시냇물)'는 실제로 그 이름을 가진 왕족을 가리키는 말장난이기도 해요. '명월(밝은 달)'은 황진이 자신의 기생 이름이에요. 한 번 바다로 가면 못 돌아오니 쉬어 가라는, 재치 있는 유혹이에요.",
+      "오늘 TV의 기타노 겐은 하루를 한 장에 접어 넣어요. 황진이가 긴 밤을 잘라 접어 두듯이요."
     ],
-    "question": "'소금을 뿌린 듯이'처럼, 오늘 본 풍경 하나를 새로운 비유로 적어 보세요.",
+    "question": "하루 중 '한 허리를 베어 내어' 아껴 두었다가 나중에 펴 보고 싶은 시간은 언제인가요?",
     "term": {
-      "word": "공감각(共感覺)",
-      "meaning": "하나의 감각을 다른 감각으로 옮겨 표현하는 것. '향기같이 애잔하다'처럼 냄새를 마음의 느낌으로, 소리를 눈에 보이게 쓰는 방법이에요."
+      "word": "시조(時調)",
+      "meaning": "고려 말부터 내려온 우리 고유의 정형시. 초장·중장·종장 세 줄로 되어 있고, 종장의 첫마디는 꼭 세 글자예요('어론 님', '명월이')."
     },
     "further": [
       {
-        "title": "「메밀꽃 필 무렵」 전문",
-        "author": "이효석",
-        "why": "오늘 대목의 앞뒤. 짧은 단편이라 한 번에 다 읽을 수 있어요. 마지막 장면의 반전이 유명해요."
+        "title": "「이화에 월백하고」",
+        "author": "이조년",
+        "why": "배꽃과 달빛과 봄밤. 가장 아름다운 시조 가운데 하나로 꼽혀요."
       },
       {
-        "title": "「봄봄」",
-        "author": "김유정",
-        "why": "같은 시대의 시골 이야기인데 이번엔 웃겨요. 데릴사위와 장인의 티격태격."
+        "title": "「어부사시사」",
+        "author": "윤선도",
+        "why": "사계절 바다 위의 어부 노래 40수. 시조가 얼마나 리듬감 있는지 느껴져요."
       },
       {
-        "title": "『까마귀』",
-        "author": "후카세 마사히사",
-        "why": "오늘의 사진집. 글이 거의 없는 책이지만, 한 편의 긴 소설처럼 넘겨 볼 수 있어요."
+        "title": "『황진이』",
+        "author": "홍석중",
+        "why": "황진이를 주인공으로 한 장편소설. 북한 작가로는 처음으로 남한의 만해문학상을 받았어요."
       }
     ]
   }
