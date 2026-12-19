@@ -1,112 +1,116 @@
 {
-  "date": "2026-12-19",
-  "issue": 8,
+  "date": "2026-12-20",
+  "issue": 9,
   "photographer": {
-    "name_ko": "다카나시 유타카",
-    "name_en": "Yutaka Takanashi",
-    "name_ja": "高梨豊",
-    "born": "1935–",
-    "group": "provoke",
-    "tagline": "달리는 차창 밖으로 흘러가는 도시를, 흔들리는 그대로 붙잡았다.",
-    "intro": "도쿄에서 태어나 광고 사진가로 일하다가, 1968년 나카히라 다쿠마 등과 함께 사진 잡지 「PROVOKE」를 만들었다. 1974년 직접 펴낸 두 권짜리 사진집 『都市へ(도시로)』는 사람보다 도시 그 자체를 찍었고, 많은 사진을 달리는 차 안에서 찍었다. PROVOKE 시대를 마무리한 책으로 꼽힌다. 그 뒤에는 커다란 카메라로 바꿔, 사라져 가는 옛 도쿄의 가게와 골목을 컬러로 차분히 기록했다(『町』).",
-    "why": "오늘은 목록 밖의 새 사진가예요. 모리야마 다이도와 같은 PROVOKE 동인이지만, 모리야마가 끝까지 거칠고 흔들리는 흑백에 머문 것과 달리, 다카나시는 흑백의 도시에서 출발해 조용한 컬러의 동네로 옮겨 갔다. 한 사람 안에 두 계열이 다 있다.",
+    "name_ko": "스기모토 히로시",
+    "name_en": "Hiroshi Sugimoto",
+    "name_ja": "杉本博司",
+    "born": "1948–",
+    "group": "staged",
+    "tagline": "영화 한 편을 사진 한 장에, 바다를 수평선 하나에 담는다.",
+    "intro": "도쿄에서 태어나 1970년대 미국으로 건너가 사진을 공부했다. 「극장」 시리즈에서는 영화가 시작할 때 셔터를 열고 끝날 때 닫는다. 두 시간의 이야기가 모두 겹쳐, 스크린은 하얀 빛 한 덩어리만 남는다. 「바다 풍경」은 세계 곳곳의 바다를 똑같이 수평선이 한가운데 오도록 찍어, 원시 시대의 바다와 지금의 바다가 구별되지 않게 한다. 자연사 박물관의 모형을 진짜처럼 찍은 「디오라마」도 유명하다.",
+    "why": "야나기 미와처럼 사진을 '연출하는' 계열이지만, 스기모토가 연출하는 건 사람이 아니라 시간이다. 이번 주에 하루를 한 장에 담은 기타노 겐, 긴 밤을 접어 둔 황진이, 꿈과 깸을 오간 장자를 지나 오늘 '시간'이라는 주제를 한데 모은다.",
     "key_works": [
-      "東京人 Tokyo-jin",
-      "都市へ Toshi-e (Towards the City)",
-      "町 Machi",
-      "光のフィールドノート"
+      "Seascapes",
+      "Theaters",
+      "Dioramas",
+      "Architecture",
+      "Lightning Fields"
     ],
     "images": [
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/ibashogallery/images/view/94058065fd2babd7382c0981e0c50f03j/ibasho-yutaka-takanashi-untitled-from-the-series-toshi-e-towards-the-city-c1970.jpg",
-        "title": "Untitled, from \"Toshi-e (Towards the City)\"",
-        "year": "c.1970",
-        "credit": "© Yutaka Takanashi / IBASHO",
-        "source": "https://ibashogallery.com/artists/223/works/"
+        "src": "https://images.squarespace-cdn.com/content/v1/581cb131be6594d1fe22a557/1492635440604-0VAPJKGGG5XD237GNEAW/image-asset.jpeg?format=2500w",
+        "title": "Ligurian Sea, Saviore, from \"Seascapes\"",
+        "year": "1993",
+        "credit": "© Hiroshi Sugimoto",
+        "source": "https://www.sugimotohiroshi.com/seascapes-1"
       },
       {
-        "src": "https://priskapasquer.art/wp-content/uploads/2014/09/TAKANASHI_0381501.jpg",
-        "title": "Untitled",
-        "year": "",
-        "credit": "© Yutaka Takanashi / Galerie Priska Pasquer",
-        "source": "https://priskapasquer.art/tag/yutaka-takanashi-exhibitions/"
+        "src": "https://images.squarespace-cdn.com/content/v1/581cb131be6594d1fe22a557/1479944617756-AVHWZ1MR5XPD6NNT39GX/701_Union+City+Drive-in_Union+City_1993.jpg?format=2500w",
+        "title": "Union City Drive-In, from \"Theaters\"",
+        "year": "1993",
+        "credit": "© Hiroshi Sugimoto",
+        "source": "https://www.sugimotohiroshi.com/drivein-theatre"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/ibashogallery/images/view/5530780dfadfb495acc9a1e756586ae0j/ibasho-yutaka-takanashi-untitled-from-the-series-toshi-e-towards-the-city-1970.jpg",
-        "title": "Untitled, from \"Toshi-e (Towards the City)\"",
-        "year": "1970",
-        "credit": "© Yutaka Takanashi / IBASHO",
-        "source": "https://ibashogallery.com/artists/223/works/"
+        "src": "https://images.squarespace-cdn.com/content/v1/581cb131be6594d1fe22a557/1492635385718-PJBXYT9M6F2FTWK7RXHC/301_CARIBBEAN_SEA%28Hi_Res%29.jpg?format=2500w",
+        "title": "Caribbean Sea, Jamaica, from \"Seascapes\"",
+        "year": "1980",
+        "credit": "© Hiroshi Sugimoto",
+        "source": "https://www.sugimotohiroshi.com/seascapes-1"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/ibashogallery/images/view/9f737662785db5b2c7cbb2cf79690957j/ibasho-yutaka-takanashi-isetan-department-store-tammy-1.000-pepper-700-shinjuku-ku-1963.jpg",
-        "title": "Isetan Department Store, Shinjuku-ku",
-        "year": "1963",
-        "credit": "© Yutaka Takanashi / IBASHO",
-        "source": "https://ibashogallery.com/artists/223/works/"
+        "src": "https://images.squarespace-cdn.com/content/v1/581cb131be6594d1fe22a557/1553291936331-VDSUC3JCGKWIFEO8XQWD/105_Polar+Bear%2C+1976-1.jpg?format=2500w",
+        "title": "Polar Bear, from \"Dioramas\"",
+        "year": "1976",
+        "credit": "© Hiroshi Sugimoto",
+        "source": "https://www.sugimotohiroshi.com/artworks"
       },
       {
-        "src": "https://priskapasquer.art/wp-content/uploads/2015/09/TAKANASHI-07110-1500x1213.jpg",
-        "title": "Untitled, from \"Machi (Town)\"",
-        "year": "1970s",
-        "credit": "© Yutaka Takanashi / Galerie Priska Pasquer",
-        "source": "https://priskapasquer.art/tag/yutaka-takanashi-exhibitions/"
+        "src": "https://images.squarespace-cdn.com/content/v1/581cb131be6594d1fe22a557/1492635469989-9WH2CZTPMV91L0IW95B8/image-asset.jpeg?format=2500w",
+        "title": "Baltic Sea, Rügen, from \"Seascapes\"",
+        "year": "1996",
+        "credit": "© Hiroshi Sugimoto",
+        "source": "https://www.sugimotohiroshi.com/seascapes-1"
       },
       {
-        "src": "https://priskapasquer.art/wp-content/uploads/2015/09/TAKANASHI-07111-1500x1213.jpg",
-        "title": "Untitled, from \"Machi (Town)\"",
-        "year": "1970s",
-        "credit": "© Yutaka Takanashi / Galerie Priska Pasquer",
-        "source": "https://priskapasquer.art/tag/yutaka-takanashi-exhibitions/"
+        "src": "https://images.squarespace-cdn.com/content/v1/581cb131be6594d1fe22a557/1492645749219-Q6NR96H6WSS6T5Y25N4U/731_Tri+City+Drive+in_San+Bernardino_1993.jpg?format=2500w",
+        "title": "Tri-City Drive-In, San Bernardino, from \"Theaters\"",
+        "year": "1993",
+        "credit": "© Hiroshi Sugimoto",
+        "source": "https://www.sugimotohiroshi.com/drivein-theatre"
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/581cb131be6594d1fe22a557/1553289588780-FH12DMYOMIWS4YNUZ02F/906_World+Trade+Center.jpg?format=2500w",
+        "title": "World Trade Center, from \"Architecture\"",
+        "year": "1997",
+        "credit": "© Hiroshi Sugimoto",
+        "source": "https://www.sugimotohiroshi.com/artworks"
       }
     ],
     "links": [
       {
-        "label": "IBASHO",
-        "url": "https://ibashogallery.com/artists/223/works/"
-      },
-      {
-        "label": "Galerie Priska Pasquer",
-        "url": "https://priskapasquer.art/tag/yutaka-takanashi-exhibitions/"
+        "label": "Hiroshi Sugimoto 공식 사이트",
+        "url": "https://www.sugimotohiroshi.com/"
       }
     ],
-    "source_note": "사진 출처: IBASHO, Galerie Priska Pasquer"
+    "source_note": "사진 출처: 스기모토 히로시 공식 사이트 (sugimotohiroshi.com)"
   },
   "literature": {
-    "kind": "토요일의 작가 이야기 · 이상",
+    "kind": "일요일의 시 · 조금 긴 시",
     "form": "poem",
-    "title": "오감도 시제1호",
-    "author": "이상",
-    "author_years": "1910–1937",
-    "year": "1934",
-    "text": "13인의아해가도로로질주하오.\n(길은막다른골목이적당하오.)\n\n제1의아해가무섭다고그리오.\n제2의아해도무섭다고그리오.\n제3의아해도무섭다고그리오.\n제4의아해도무섭다고그리오.\n제5의아해도무섭다고그리오.\n제6의아해도무섭다고그리오.\n제7의아해도무섭다고그리오.\n제8의아해도무섭다고그리오.\n제9의아해도무섭다고그리오.\n제10의아해도무섭다고그리오.\n제11의아해가무섭다고그리오.\n제12의아해도무섭다고그리오.\n제13의아해도무섭다고그리오.\n13인의아해는무서운아해와무서워하는아해와그렇게뿐이모였소.(다른사정은없는것이차라리나았소)\n\n그중에1인의아해가무서운아해라도좋소.\n그중에2인의아해가무서운아해라도좋소.\n그중에2인의아해가무서워하는아해라도좋소.\n그중에1인의아해가무서워하는아해라도좋소.\n\n(길은뚫린골목이라도적당하오.)\n13인의아해가도로로질주하지아니하여도좋소.",
-    "source_note": "「조선중앙일보」(1934) 연재. 띄어쓰기가 없는 것은 원래 그렇게 쓴 것입니다. 저작권 보호 기간이 끝난 작품입니다.",
+    "title": "님의 침묵",
+    "author": "한용운",
+    "author_years": "1879–1944",
+    "year": "1926",
+    "text": "님은 갔습니다. 아아, 사랑하는 나의 님은 갔습니다.\n푸른 산빛을 깨치고 단풍나무 숲을 향하여 난 작은 길을 걸어서, 차마 떨치고 갔습니다.\n황금의 꽃같이 굳고 빛나던 옛 맹세는 차디찬 티끌이 되어서 한숨의 미풍에 날아갔습니다.\n날카로운 첫 키스의 추억은 나의 운명의 지침을 돌려 놓고, 뒷걸음쳐서 사라졌습니다.\n나는 향기로운 님의 말소리에 귀먹고, 꽃다운 님의 얼굴에 눈멀었습니다.\n사랑도 사람의 일이라, 만날 때에 미리 떠날 것을 염려하고 경계하지 아니한 것은 아니지만, 이별은 뜻밖의 일이 되고, 놀란 가슴은 새로운 슬픔에 터집니다.\n그러나 이별을 쓸데없는 눈물의 원천을 만들고 마는 것은 스스로 사랑을 깨치는 것인 줄 아는 까닭에, 걷잡을 수 없는 슬픔의 힘을 옮겨서 새 희망의 정수박이에 들어부었습니다.\n우리는 만날 때에 떠날 것을 염려하는 것과 같이, 떠날 때에 다시 만날 것을 믿습니다.\n아아, 님은 갔지마는 나는 님을 보내지 아니하였습니다.\n제 곡조를 못 이기는 사랑의 노래는 님의 침묵을 휩싸고 돕니다.",
+    "source_note": "시집 『님의 침묵』(1926)의 표제작. 저작권 보호 기간이 끝난 작품입니다.",
     "notes": [
-      "이상(본명 김해경)은 건축을 공부한 기사였어요. 숫자, 도면, 거울 같은 차가운 것들로 시를 썼고, 스물일곱에 도쿄에서 세상을 떠났어요.",
-      "이 시가 신문에 실리자 '미친 사람의 잠꼬대냐'는 독자 항의가 빗발쳐, 15편으로 연재를 멈춰야 했어요. 지금은 한국 모더니즘 시의 출발점으로 꼽혀요.",
-      "띄어쓰기를 없애고, 같은 문장을 열세 번 되풀이해요. 읽는 사람도 숨 쉴 틈 없이 '질주'하게 만드는 장치예요. 무서운 아이와 무서워하는 아이는 결국 구별되지 않아요.",
-      "'아해'는 아이, '오감도'는 새가 내려다본 그림(조감도)의 '조(鳥)'를 '까마귀 오(烏)'로 바꾼 말이에요. 오늘 TV의 다카나시 유타카도 달리는 차에서 불안한 도시를 찍었어요. 지난 수요일 후카세의 까마귀도 떠올려 보세요."
+      "한용운은 스님이자 독립운동가였어요. 3·1 운동 때 민족 대표 33인 가운데 한 사람이었고, 끝까지 일제에 타협하지 않았어요.",
+      "'님'은 떠난 연인으로 읽어도 되고, 빼앗긴 나라나 깨달음(부처)으로 읽어도 돼요. 하나로 정하지 않아서 오래 읽히는 시예요.",
+      "가장 중요한 줄은 '님은 갔지마는 나는 님을 보내지 아니하였습니다'예요. 말이 안 되는 것 같지만, 몸은 떠났어도 마음으로는 놓지 않았다는 뜻이에요. 슬픔을 희망으로 바꾸는 이 뒤집기가 시의 중심이에요.",
+      "오늘 TV의 스기모토 히로시는 영화 두 시간을 하얀 빛 한 장으로 바꿔요. 모든 장면이 사라진 그 자리에 오히려 모든 것이 남아 있어요. '침묵'이 노래를 품고 있는 이 시와 닮았어요."
     ],
-    "question": "요즘 나를 '도로로 질주'하게 만드는 것은 무엇인가요? 그 길은 '막다른 골목'인가요, '뚫린 골목'인가요?",
+    "question": "떠났지만 '보내지 아니한' 것이 있나요? 사람이어도, 장소나 시절이어도 좋아요.",
     "term": {
-      "word": "모더니즘",
-      "meaning": "20세기 초, 도시와 기계의 시대에 맞춰 옛 형식을 깨고 새로운 표현을 찾은 예술 운동. 이상은 띄어쓰기와 숫자, 반복으로 시의 형식 자체를 실험했어요."
+      "word": "역설(逆說)",
+      "meaning": "겉으로는 앞뒤가 맞지 않는 말 속에 더 깊은 진실을 담는 표현. '님은 갔지마는 나는 님을 보내지 아니하였습니다'가 대표적인 예예요."
     },
     "further": [
       {
-        "title": "「날개」",
-        "author": "이상",
-        "why": "'박제가 되어 버린 천재를 아시오?'로 시작하는 단편소설. 이상을 가장 쉽게 만나는 길이에요."
+        "title": "「알 수 없어요」",
+        "author": "한용운",
+        "why": "'바람도 없는 공중에 수직의 파문을 내이며 고요히 떨어지는 오동잎은 누구의 발자취입니까.' 같은 시집의 또 다른 대표작."
       },
       {
-        "title": "「거울」",
-        "author": "이상",
-        "why": "어제 추천했던 시. 오늘 시와 나란히 읽으면 이상의 '나'가 보여요."
+        "title": "「나룻배와 행인」",
+        "author": "한용운",
+        "why": "'나는 나룻배 / 당신은 행인'. 기다림을 아주 쉬운 말로 쓴 짧은 시."
       },
       {
-        "title": "『소설가 구보씨의 일일』",
-        "author": "박태원",
-        "why": "이상의 친구가 쓴 소설. 1930년대 경성 거리를 하루 종일 걸어 다니는 이야기예요."
+        "title": "「초혼」",
+        "author": "김소월",
+        "why": "같은 시대, 떠난 님을 부르는 또 하나의 노래. 지난 월요일의 소월과 비교해 보세요."
       }
     ]
   }
