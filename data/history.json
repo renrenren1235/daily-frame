@@ -79,6 +79,14 @@
       "group": "quiet",
       "literature": "윤동주 「자화상」",
       "lit_category": "korean_poem"
+    },
+    {
+      "date": "2026-12-22",
+      "issue": 11,
+      "photographer": "Daido Moriyama",
+      "group": "provoke",
+      "literature": "보들레르 「지나가는 여인에게」",
+      "lit_category": "foreign_poem"
     }
   ]
 }
