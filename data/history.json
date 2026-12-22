@@ -87,6 +87,14 @@
       "group": "provoke",
       "literature": "보들레르 「지나가는 여인에게」",
       "lit_category": "foreign_poem"
+    },
+    {
+      "date": "2026-12-23",
+      "issue": 12,
+      "photographer": "Morimura Yasumasa",
+      "group": "staged",
+      "literature": "카프카 「변신」 (첫 대목)",
+      "lit_category": "prose"
     }
   ]
 }

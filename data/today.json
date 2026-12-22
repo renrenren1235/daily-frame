@@ -1,124 +1,118 @@
 {
-  "date": "2026-12-22",
-  "issue": 11,
+  "date": "2026-12-23",
+  "issue": 12,
   "photographer": {
-    "name_ko": "모리야마 다이도",
-    "name_en": "Daido Moriyama",
-    "name_ja": "森山大道",
-    "born": "1938–",
-    "group": "provoke",
-    "tagline": "거칠게, 흔들리게, 흐리게. 도시를 떠돌며 셔터를 누른다.",
-    "intro": "오사카에서 태어나 호소에 에이코의 조수로 일하다 독립했다. 1969년 동인지 『PROVOKE』에 합류해 '아레·부레·보케(거칠고, 흔들리고, 초점이 나간)' 사진으로 일본 사진을 뒤흔들었다. 작은 카메라를 들고 신주쿠 뒷골목을 걸으며 눈에 걸린 것을 그대로 찍는다. 『사냥꾼』(1972), 『개의 기억』(1984) 같은 책을 냈고, 2019년 하셀블라드 상을 받았다.",
-    "why": "직접 좋아한다고 한 사진가예요. 지난주 도마쓰 쇼메이, 후카세 마사히사, 다카나시 유타카와 같은 PROVOKE 계열의 한가운데에 있는 사람이에요. 오늘 시도 대도시 거리에서 스쳐 간 한 순간을 붙잡아서, 그의 스냅 사진과 잘 겹쳐요.",
+    "name_ko": "모리무라 야스마사",
+    "name_en": "Morimura Yasumasa",
+    "name_ja": "森村泰昌",
+    "born": "1951–",
+    "group": "staged",
+    "tagline": "고흐가 되고, 프리다가 되고, 레오나르도가 된다. 모든 사진이 자화상이다.",
+    "intro": "오사카에서 태어나 지금도 오사카에서 작업한다. 1985년 자신이 고흐의 자화상 속 인물로 분장한 「Portrait／Van Gogh」를 처음 발표했다. 그 뒤 40년 동안 명화 속 인물, 영화 여배우, 역사 속 인물로 직접 분장해 사진을 찍어 왔다. 얼굴은 늘 자기 얼굴인데, 그 얼굴을 빌려 '나란 누구인가', '보는 사람과 보이는 사람'을 묻는다.",
+    "why": "직접 좋아한다고 한 야나기 미와처럼, 무대를 꾸미고 사람을 분장시켜 '만든 사진'의 대표 작가예요. 어제의 이시우치 미야코는 프리다 칼로의 유품을 찍었는데, 모리무라는 프리다 자신이 되었어요. 오늘 문학의 카프카도 그가 분장한 인물 중 하나예요(Boys' Kafka).",
     "key_works": [
-      "にっぽん劇場写真帖 Japan: A Photo Theater",
-      "写真よさようなら Farewell Photography",
-      "狩人 A Hunter",
-      "犬の記憶 Memory of a Dog",
-      "Lips"
+      "Portrait／Van Gogh",
+      "Daughter of Art History",
+      "Actress",
+      "An Inner Dialogue with Frida Kahlo",
+      "Requiem",
+      "Self-Portraits through Art History"
     ],
     "images": [
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/60618d834d373ee0a0a7e2bc2ffc0cbfj/michaelhoppengallery-daido-moriyama-memory-of-dog-2-1982.jpg",
-        "title": "Memory of a Dog 2",
-        "year": "1982",
-        "credit": "© Daido Moriyama / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/53-daido-moriyama/works/"
+        "src": "https://shugoarts.com/wp/wp-content/uploads/2025/02/MO04-4-15852_web.jpg",
+        "title": "Self-Portraits through Art History (Van Eyck in a Red Turban)",
+        "year": "2016/2018",
+        "credit": "© Morimura Yasumasa / ShugoArts",
+        "source": "https://shugoarts.com/en/artists/morimura-yasumasa"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/7193f3d462fc0decab5e570085889ae3j/michaelhoppengallery-daido-moriyama-provoke-no.-2-1969.jpg",
-        "title": "Provoke No. 2",
-        "year": "1969",
-        "credit": "© Daido Moriyama / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/53-daido-moriyama/works/"
+        "src": "https://shugoarts.com/wp/wp-content/uploads/2024/12/MO04-4-04338-web_Inner_Dialogue_with_Frida_Kahlo_Four_Parrots.jpg",
+        "title": "An Inner Dialogue with Frida Kahlo (Four Parrots)",
+        "year": "2001",
+        "credit": "© Morimura Yasumasa / ShugoArts",
+        "source": "https://shugoarts.com/en/artists/morimura-yasumasa"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/45fb168566a89e5561ed5eb9da48aca7j/michaelhoppengallery-daido-moriyama-daido-hysteric-no.-8-1997.jpg",
-        "title": "Daido Hysteric No. 8",
-        "year": "1997",
-        "credit": "© Daido Moriyama / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/53-daido-moriyama/works/"
+        "src": "https://shugoarts.com/wp/wp-content/uploads/2025/02/MO04-4-15849_web.jpg",
+        "title": "Self-Portraits through Art History (What Leonardo's Face Says)",
+        "year": "",
+        "credit": "© Morimura Yasumasa / ShugoArts",
+        "source": "https://shugoarts.com/en/artists/morimura-yasumasa"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/25e5819d3494bd431ed2ce0bc16f3240j/michaelhoppengallery-daido-moriyama-light-and-shadow-6-illumination-yokohama-1982.jpg",
-        "title": "Light and Shadow 6 — Illumination, Yokohama",
-        "year": "1982",
-        "credit": "© Daido Moriyama / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/53-daido-moriyama/works/"
+        "src": "https://shugoarts.com/wp/wp-content/uploads/2025/02/MO04-4-12988-01.jpg",
+        "title": "Boys' Kafka",
+        "year": "",
+        "credit": "© Morimura Yasumasa / ShugoArts",
+        "source": "https://shugoarts.com/en/artists/morimura-yasumasa"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/7aad7765a43599a3defcc2c715ddd47dj/michaelhoppengallery-daido-moriyama-tokyo-a-following-story-3-winter-trip-1984.jpg",
-        "title": "Tokyo, A Following Story 3 — Winter Trip",
-        "year": "1984",
-        "credit": "© Daido Moriyama / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/53-daido-moriyama/works/"
+        "src": "https://shugoarts.com/wp/wp-content/uploads/2025/02/MO04-4-17977_web.jpg",
+        "title": "Tableau of Symphony “EROICA No.6”",
+        "year": "",
+        "credit": "© Morimura Yasumasa / ShugoArts",
+        "source": "https://shugoarts.com/en/artists/morimura-yasumasa"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/c37be0fb1b20c1eb3cb8a206c23f6f3dj/michaelhoppengallery-daido-moriyama-lips-1980-s.jpg",
-        "title": "Lips",
-        "year": "1980s",
-        "credit": "© Daido Moriyama / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/53-daido-moriyama/works/"
+        "src": "https://shugoarts.com/wp/wp-content/uploads/2025/02/MO04-4-17978_web.jpg",
+        "title": "Want to change the world? Be seriously unserious (Miró A)",
+        "year": "",
+        "credit": "© Morimura Yasumasa / ShugoArts",
+        "source": "https://shugoarts.com/en/artists/morimura-yasumasa"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/e51ab3ab998f84b2b6d1a7aaea03310ej/michaelhoppengallery-daido-moriyama-tights-1987-2011-no.19-1987.jpg",
-        "title": "Tights No. 19",
-        "year": "1987",
-        "credit": "© Daido Moriyama / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/53-daido-moriyama/works/"
-      },
-      {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/85ebcc541b8e3c2a00ead8e5e531203fj/michaelhoppengallery-daido-moriyama-light-and-shadow-4-hat-1982.jpg",
-        "title": "Light and Shadow 4 — Hat",
-        "year": "1982",
-        "credit": "© Daido Moriyama / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/53-daido-moriyama/works/"
+        "src": "https://shugoarts.com/wp/wp-content/uploads/2025/02/MO04-4-17976_web.jpg",
+        "title": "Mysterious Illusion of KAINOSHŌ",
+        "year": "",
+        "credit": "© Morimura Yasumasa / ShugoArts",
+        "source": "https://shugoarts.com/en/artists/morimura-yasumasa"
       }
     ],
     "links": [
       {
-        "label": "Michael Hoppen Gallery",
-        "url": "https://www.michaelhoppengallery.com/artists/53-daido-moriyama/works/"
+        "label": "ShugoArts",
+        "url": "https://shugoarts.com/en/artists/morimura-yasumasa"
       }
     ],
-    "source_note": "사진 출처: Michael Hoppen Gallery (michaelhoppengallery.com)"
+    "source_note": "사진 출처: ShugoArts (shugoarts.com)"
   },
   "literature": {
-    "kind": "오늘의 시 · 외국 시",
-    "form": "poem",
-    "title": "지나가는 여인에게 (À une passante)",
-    "author": "샤를 보들레르 Charles Baudelaire",
-    "author_years": "1821–1867",
-    "year": "1860 (『악의 꽃』 1861년판)",
-    "original": "La rue assourdissante autour de moi hurlait.\nLongue, mince, en grand deuil, douleur majestueuse,\nUne femme passa, d'une main fastueuse\nSoulevant, balançant le feston et l'ourlet ;\n\nAgile et noble, avec sa jambe de statue.\nMoi, je buvais, crispé comme un extravagant,\nDans son œil, ciel livide où germe l'ouragan,\nLa douceur qui fascine et le plaisir qui tue.\n\nUn éclair… puis la nuit ! — Fugitive beauté\nDont le regard m'a fait soudainement renaître,\nNe te verrai-je plus que dans l'éternité ?\n\nAilleurs, bien loin d'ici ! trop tard ! jamais peut-être !\nCar j'ignore où tu fuis, tu ne sais où je vais,\nÔ toi que j'eusse aimée, ô toi qui le savais !",
-    "text": "귀를 먹먹하게 하는 거리가 내 둘레에서 울부짖고 있었다.\n훤칠하고 가냘픈, 깊은 상복 차림의, 장엄한 슬픔 같은\n한 여인이 지나갔다, 화사한 한 손으로\n치맛단과 그 장식을 살짝 들어 흔들며.\n\n날렵하고 기품 있게, 조각상 같은 다리로.\n나는 넋 나간 사람처럼 굳은 채 마셨다,\n폭풍이 움트는 납빛 하늘 같은 그 눈 속에서\n홀리는 다정함과 사람을 죽이는 기쁨을.\n\n번갯불 한 번… 그리고 밤! — 달아나는 아름다움이여,\n그 눈길로 나를 문득 다시 태어나게 한 이여,\n이제 그대를 영원 속에서밖에 보지 못하는가?\n\n다른 곳, 아주 먼 곳에서! 너무 늦게! 어쩌면 영영!\n그대 가는 곳 나는 모르고, 나 가는 곳 그대 모르니,\n오, 내가 사랑했을 그대여, 오, 그걸 알던 그대여!",
-    "source_note": "『악의 꽃 Les Fleurs du mal』 「파리 풍경」 수록. 원작과 번역 모두 저작권 보호 기간이 끝났어요. 번역 Claude.",
+    "kind": "오늘의 산문 · 소설의 한 대목",
+    "form": "prose",
+    "title": "변신 (Die Verwandlung) — 첫 대목",
+    "author": "프란츠 카프카 Franz Kafka",
+    "author_years": "1883–1924",
+    "year": "1915",
+    "original": "Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt. Er lag auf seinem panzerartig harten Rücken und sah, wenn er den Kopf ein wenig hob, seinen gewölbten, braunen, von bogenförmigen Versteifungen geteilten Bauch, auf dessen Höhe sich die Bettdecke, zum gänzlichen Niedergleiten bereit, kaum noch erhalten konnte. Seine vielen, im Vergleich zu seinem sonstigen Umfang kläglich dünnen Beine flimmerten ihm hilflos vor den Augen.\n\n»Was ist mit mir geschehen?«, dachte er. Es war kein Traum. Sein Zimmer, ein richtiges, nur etwas zu kleines Menschenzimmer, lag ruhig zwischen den vier wohlbekannten Wänden.",
+    "text": "어느 날 아침 그레고르 잠자가 뒤숭숭한 꿈에서 깨어났을 때, 그는 자신이 침대 속에서 한 마리 끔찍한 벌레로 변해 있는 것을 알았다. 그는 갑옷처럼 딱딱한 등을 대고 누워 있었다. 고개를 조금 들자 둥글게 부푼 갈색 배가 보였다. 배는 활 모양의 단단한 마디들로 나뉘어 있었고, 그 꼭대기에 걸친 이불은 당장이라도 미끄러져 내릴 듯 겨우 붙어 있었다. 몸의 다른 부분에 비하면 형편없이 가느다란 수많은 다리가 눈앞에서 속절없이 버둥거렸다.\n\n'내게 무슨 일이 일어난 거지?' 그는 생각했다. 꿈이 아니었다. 그의 방, 조금 좁을 뿐 제대로 된 사람의 방이 낯익은 네 벽 사이에 조용히 놓여 있었다.",
+    "source_note": "1915년 발표. 원작과 번역 모두 저작권 보호 기간이 끝났어요. 번역 Claude.",
     "notes": [
-      "무대는 19세기 파리의 시끄러운 큰길이에요. 상복을 입은 낯선 여인과 눈이 한 번 마주치고, 그녀는 군중 속으로 사라져요.",
-      "'번갯불 한 번… 그리고 밤!' 한 줄이 시 전체를 담고 있어요. 사랑이 시작되자마자 끝나 버려요. 대도시에서만 생기는 새로운 감정이에요.",
-      "마지막 줄은 가정법이에요. '사랑했을' 사람, 일어나지 않은 일에 대한 그리움이에요. 그녀도 그걸 알았을 거라고 화자는 믿어요.",
-      "오늘 TV의 모리야마 다이도도 도시를 걸으며 스쳐 가는 사람과 사물을 한 컷으로 낚아채요. 흔들리고 흐린 그의 사진이 이 시의 '번갯불' 같아요."
+      "세계에서 가장 유명한 첫 문장 가운데 하나예요. 소설은 '왜 벌레가 됐는지'를 끝까지 설명하지 않아요. 일은 그냥 일어나 버렸어요.",
+      "놀라운 건 말투예요. 끔찍한 일을 아주 차분하게, 보고서처럼 적어요. 이 침착함 때문에 더 기묘하고 더 무서워요.",
+      "'꿈이 아니었다' 다음에 오는 건 '제대로 된 사람의 방'이에요. 몸은 벌레인데 방은 여전히 사람의 방이라, 둘 사이의 어긋남이 도드라져요.",
+      "오늘 TV의 모리무라 야스마사는 매번 다른 사람으로 '변신'해서 사진을 찍어요. 카프카로 분장한 작품(Boys' Kafka)도 있어요. 겉모습이 바뀌어도 나는 나인가, 두 작품이 같은 질문을 해요."
     ],
-    "question": "길에서 한 번 스치고 다시는 못 본 사람이 있나요? 그 사람에게 한 줄을 써 보세요.",
+    "question": "어느 날 아침 다른 존재로 깨어난다면, 무엇이 되어 있으면 좋겠어요? 혹은 무엇이 가장 무섭나요?",
     "term": {
-      "word": "소네트(sonnet)",
-      "meaning": "14행으로 된 서양의 정형시. 이 시는 4·4·3·3행으로 나뉘어요. 앞 8행에서 장면을 보여 주고, 뒤 6행에서 마음이 돌아서며 터져 나와요."
+      "word": "부조리(不條理)",
+      "meaning": "이치에 맞지 않고, 설명도 이유도 없는 상황. 카프카의 소설에서는 이런 일이 아무렇지 않게 일상 속에서 일어나요. 그래서 '카프카적(Kafkaesque)'이라는 말까지 생겼어요."
     },
     "further": [
       {
-        "title": "『파리의 우울』",
-        "author": "샤를 보들레르",
-        "why": "같은 파리 거리를 산문시로 쓴 책. 짧은 글이라 하루 한 편씩 읽기 좋아요."
+        "title": "『변신』 전문",
+        "author": "프란츠 카프카",
+        "why": "오늘 읽은 첫 대목 뒤로 가족 이야기가 이어져요. 100쪽 남짓이라 한두 저녁이면 읽어요."
       },
       {
-        "title": "「보들레르의 몇 가지 모티프에 대하여」",
-        "author": "발터 벤야민",
-        "why": "이 시를 '군중 속 첫눈에 반한 사랑이 아니라 마지막 눈길에 반한 사랑'이라고 읽은 유명한 에세이."
+        "title": "『변신 이야기』",
+        "author": "오비디우스",
+        "why": "사람이 나무, 꽃, 새로 변하는 그리스·로마 신화 모음. 서양 '변신' 이야기의 뿌리예요."
       },
       {
-        "title": "『犬の記憶 개의 기억』",
-        "author": "모리야마 다이도",
-        "why": "오늘의 사진가가 쓴 산문집. 왜 그렇게 걷고 찍는지 스스로 말해요."
+        "title": "「Portrait／Van Gogh」 (1985)",
+        "author": "모리무라 야스마사",
+        "why": "오늘의 사진가가 처음 '변신'한 작품. 검색해서 고흐의 자화상과 나란히 보면 재밌어요."
       }
     ]
   }
