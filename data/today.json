@@ -1,96 +1,118 @@
 {
-  "date": "2026-12-25",
-  "issue": 14,
+  "date": "2026-12-26",
+  "issue": 15,
   "photographer": {
-    "name_ko": "호소에 에이코",
-    "name_en": "Eikoh Hosoe",
-    "name_ja": "細江英公",
-    "born": "1933–2024",
-    "group": "provoke",
-    "tagline": "사진으로 연극을 한다. 몸과 꿈과 신화가 흑백 속에서 뒤엉킨다.",
-    "intro": "야마가타현에서 태어나 도쿄에서 자랐다. 1959년 도마쓰 쇼메이 등과 사진가 그룹 VIVO를 만들었다. 소설가 미시마 유키오를 모델로 한 『장미형(薔薇刑)』, 무용가 히지카타 다쓰미가 아키타의 논밭을 뛰어다니는 『가마이타치(鎌鼬)』로, 사진을 기록이 아닌 무대이자 시로 바꿔 놓았다. 젊은 모리야마 다이도가 그의 조수였다.",
-    "why": "처음 고른 목록 속 모리야마 계열 사진가예요. 사흘 전의 모리야마 다이도가 바로 이 사람의 조수로 사진을 시작했어요. 거친 흑백은 모리야마와, 꾸며 낸 장면은 야나기 미와와 이어져서 두 계열 사이에 서 있어요. 오늘 문학의 '장미'는 그의 『장미형』과 짝을 이뤄요.",
+    "name_ko": "야마모토 간스케",
+    "name_en": "Kansuke Yamamoto",
+    "name_ja": "山本悍右",
+    "born": "1914–1987",
+    "group": "staged",
+    "tagline": "바닷가 계단 위의 전화기. 사진으로 쓴 초현실주의 시.",
+    "intro": "나고야에서 태어나 평생 나고야에서 활동한 사진가이자 시인. 1930년대 유럽의 초현실주의를 받아들여, 엉뚱한 사물을 낯선 곳에 놓고 찍거나 사진을 오리고 겹쳐 꿈 같은 장면을 만들었다. 1938년 초현실주의 잡지 『밤의 분수(夜の噴水)』를 냈다가 전쟁 중 당국의 탄압을 받기도 했다. 전쟁이 끝난 뒤에도 1980년대까지 실험을 이어 갔다.",
+    "why": "오늘은 목록 밖의 새 사진가예요. 야나기 미와, 모리무라 야스마사처럼 장면을 '만드는' 사진의 일본 할아버지뻘이에요. 사흘 전 모리무라, 어제 호소에 에이코의 연출 사진이 어디서 왔는지 거슬러 올라가 보는 날이에요.",
     "key_works": [
-      "男と女 Man and Woman",
-      "薔薇刑 Ordeal by Roses",
-      "鎌鼬 Kamaitachi",
-      "抱擁 Embrace",
-      "Simon: A Private Landscape"
+      "夜の噴水 Night Fountain",
+      "Landscape",
+      "The Desert's Nest",
+      "I'd Like to Think While Inside the Body of a Horse"
     ],
     "images": [
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/49923b8e87ae6319a6e9f0f4bce5356dj/michaelhoppengallery-eikoh-hosoe-ordeal-by-roses-32-1961.jpg",
-        "title": "Ordeal by Roses #32",
-        "year": "1961",
-        "credit": "© Eikoh Hosoe / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/89-eikoh-hosoe/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/e491f5a3c47ad52a132c32f8a3dd7243j/michaelhoppengallery-kansuke-yamamoto-landscape-1940.jpg",
+        "title": "Landscape",
+        "year": "1940",
+        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/91ba92d6bd2e07af3b054f35f7c925aaj/michaelhoppengallery-eikoh-hosoe-simon-lips-1971.jpg",
-        "title": "Simon: A Private Landscape — Lips",
-        "year": "1971",
-        "credit": "© Eikoh Hosoe / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/89-eikoh-hosoe/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/10793c3a2715480bdc04038c33e007afj/michaelhoppengallery-kansuke-yamamoto-i-d-like-to-think-while-inside-the-body-of-a-horse-1964.jpg",
+        "title": "I'd Like to Think While Inside the Body of a Horse",
+        "year": "1964",
+        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/9e86ab4a53f506426b96920765c74e5fj/michaelhoppengallery-eikoh-hosoe-ordeal-by-roses-6-1961.jpg",
-        "title": "Ordeal by Roses #6",
-        "year": "1961",
-        "credit": "© Eikoh Hosoe / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/89-eikoh-hosoe/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/e6b2bbae1b100c8ef8df4838dfc88e41j/michaelhoppengallery-kansuke-yamamoto-untitled-1940.jpg",
+        "title": "Untitled",
+        "year": "1940",
+        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/baf76e0897c2e1e5eee9edaad3db9625j/michaelhoppengallery-eikoh-hosoe-man-and-woman-20-1960.jpg",
-        "title": "Man and Woman #20",
-        "year": "1960",
-        "credit": "© Eikoh Hosoe / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/89-eikoh-hosoe/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/c6271f708c41e4b3d9a098a75deab851j/michaelhoppengallery-kansuke-yamamoto-the-desert-s-nest-1956.jpg",
+        "title": "The Desert's Nest",
+        "year": "1956",
+        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/21c64573b0a90ee66e78fdacd7e89827j/michaelhoppengallery-kansuke-yamamoto-icarus-s-episode-1949.jpg",
+        "title": "Icarus's Episode",
+        "year": "1949",
+        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/f8a06d06cce343030fc6ebc5e1a6bdf0j/michaelhoppengallery-kansuke-yamamoto-oval-landscape-1963.jpg",
+        "title": "Oval Landscape",
+        "year": "1963",
+        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/980b1e000a26eed882045ab8f6f7d3f7j/michaelhoppengallery-kansuke-yamamoto-untitled-1932-1933.jpg",
+        "title": "Untitled",
+        "year": "1932–33",
+        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/089ea74a96a23a691d9c48d4b78e192bj/michaelhoppengallery-kansuke-yamamoto-field-rabbit-1963.jpg",
+        "title": "Field Rabbit",
+        "year": "1963",
+        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
       }
     ],
     "links": [
       {
         "label": "Michael Hoppen Gallery",
-        "url": "https://www.michaelhoppengallery.com/artists/89-eikoh-hosoe/works/"
+        "url": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
       }
     ],
     "source_note": "사진 출처: Michael Hoppen Gallery (michaelhoppengallery.com)"
   },
   "literature": {
-    "kind": "오늘의 고전 · 서양 희곡",
+    "kind": "토요일 · 문학 개념 + 짧은 시",
     "form": "poem",
-    "title": "로미오와 줄리엣 2막 2장 — 발코니 장면",
-    "author": "윌리엄 셰익스피어 William Shakespeare",
-    "author_years": "1564–1616",
-    "year": "1597년 무렵",
-    "original": "O Romeo, Romeo! wherefore art thou Romeo?\nDeny thy father and refuse thy name;\nOr, if thou wilt not, be but sworn my love,\nAnd I'll no longer be a Capulet.\n…\n'Tis but thy name that is my enemy;\nThou art thyself, though not a Montague.\nWhat's Montague? It is nor hand, nor foot,\nNor arm, nor face, nor any other part\nBelonging to a man. O, be some other name!\nWhat's in a name? That which we call a rose\nBy any other name would smell as sweet;\nSo Romeo would, were he not Romeo call'd,\nRetain that dear perfection which he owes\nWithout that title. Romeo, doff thy name,\nAnd for that name, which is no part of thee,\nTake all myself.",
-    "text": "오 로미오, 로미오! 어째서 당신은 로미오인가요?\n아버지를 부정하고 그 이름을 버려요.\n그게 싫다면 날 사랑한다고 맹세만 해 줘요,\n그러면 나도 더는 캐풀렛이 아닐 테니.\n…\n내 원수는 당신의 이름뿐이에요.\n몬터규가 아니어도 당신은 당신이잖아요.\n몬터규가 뭔데요? 손도 발도 아니고,\n팔도 얼굴도, 사람에게 딸린\n그 어떤 부분도 아니에요. 오, 다른 이름이 돼 줘요!\n이름이 뭐길래요? 우리가 장미라 부르는 것은\n다른 이름으로 불러도 똑같이 향기로울 거예요.\n로미오도 로미오라 불리지 않는다 해도\n그 이름 없이 지금의 귀한 완전함을\n그대로 지니겠죠. 로미오, 그 이름을 벗어요.\n당신의 일부도 아닌 그 이름 대신\n나를 전부 가져요.",
-    "source_note": "『Romeo and Juliet』 2막 2장, 줄리엣의 대사 가운데. 원작과 번역 모두 저작권 보호 기간이 끝났어요. 번역 Claude.",
+    "title": "미라보 다리 (Le Pont Mirabeau)",
+    "author": "기욤 아폴리네르 Guillaume Apollinaire",
+    "author_years": "1880–1918",
+    "year": "1912 (『알코올』 1913)",
+    "original": "Sous le pont Mirabeau coule la Seine\n      Et nos amours\n   Faut-il qu'il m'en souvienne\nLa joie venait toujours après la peine\n\n   Vienne la nuit sonne l'heure\n   Les jours s'en vont je demeure\n\nLes mains dans les mains restons face à face\n      Tandis que sous\n   Le pont de nos bras passe\nDes éternels regards l'onde si lasse\n\n   Vienne la nuit sonne l'heure\n   Les jours s'en vont je demeure\n\nL'amour s'en va comme cette eau courante\n      L'amour s'en va\n   Comme la vie est lente\nEt comme l'Espérance est violente\n\n   Vienne la nuit sonne l'heure\n   Les jours s'en vont je demeure\n\nPassent les jours et passent les semaines\n      Ni temps passé\n   Ni les amours reviennent\nSous le pont Mirabeau coule la Seine\n\n   Vienne la nuit sonne l'heure\n   Les jours s'en vont je demeure",
+    "text": "미라보 다리 아래 센강이 흐르고\n      우리의 사랑도\n   나는 기억해야 하는가\n기쁨은 언제나 괴로움 뒤에 왔음을\n\n   밤이여 오라 종이여 울려라\n   날들은 가고 나는 남는다\n\n손에 손을 잡고 얼굴을 마주하자\n      그사이 우리\n   팔이 이룬 다리 아래로\n영원한 눈길에 지친 물결이 흘러가는 동안\n\n   밤이여 오라 종이여 울려라\n   날들은 가고 나는 남는다\n\n사랑은 가 버린다 이 흐르는 물처럼\n      사랑은 가 버린다\n   삶은 어찌 이리 느리고\n희망은 어찌 이리 격렬한가\n\n   밤이여 오라 종이여 울려라\n   날들은 가고 나는 남는다\n\n날들이 지나고 주일들이 지나도\n      지난 시간도\n   사랑도 돌아오지 않고\n미라보 다리 아래 센강이 흐른다\n\n   밤이여 오라 종이여 울려라\n   날들은 가고 나는 남는다",
+    "source_note": "시집 『알코올 Alcools』 수록. 원작과 번역 모두 저작권 보호 기간이 끝났어요. 번역 Claude.",
     "notes": [
-      "크리스마스라 가장 유명한 사랑의 장면을 골랐어요. 밤, 줄리엣이 발코니에서 혼잣말을 하고, 아래 정원에 숨은 로미오가 그걸 몰래 들어요.",
-      "첫 줄의 'wherefore'는 '어디'가 아니라 '왜'라는 뜻이에요. '어디 있나요?'가 아니라 '왜 하필 원수 집안의 로미오인가요?'라는 한탄이에요.",
-      "줄리엣은 이름과 사람을 떼어 놓아요. 장미는 다른 이름이어도 향기롭다. 집안의 이름이 아니라 그 사람 자체를 사랑한다는 뜻이에요. 열세 살 소녀의 말이라기엔 아주 철학적이죠.",
-      "오늘 TV의 호소에 에이코는 『장미형』에서 장미를 든 미시마 유키오를 찍었어요. 같은 장미가 한쪽에선 사랑, 한쪽에선 아름다움과 죽음의 상징이 돼요."
+      "오늘의 개념은 '초현실주의'. 이 말을 처음 만든 사람이 아폴리네르예요(1917). 이성보다 꿈과 우연을 믿는 예술이에요.",
+      "초현실주의자들이 좋아한 문장: '해부대 위 재봉틀과 우산의 우연한 만남처럼 아름다운'(로트레아몽). 상관없는 것끼리 만나면 새 현실이 생겨요.",
+      "이 시는 꿈보다 노래에 가까워요. 사랑이 센강처럼 흘러가고 '날들은 가고 나는 남는다'가 네 번 돌아와요. 한 해가 저무는 지금 읽기 좋아요.",
+      "오늘 TV의 야마모토 간스케는 바닷가 계단에 전화기를 놓았어요. '재봉틀과 우산'을 사진으로 옮긴 셈이에요."
     ],
-    "question": "내 이름이 다른 이름이었다면, 나는 지금과 다른 사람이었을까요?",
+    "question": "서로 아무 상관 없는 물건 두 개를 골라 한 장면에 놓아 보세요. 어떤 이야기가 생기나요?",
     "term": {
-      "word": "독백(獨白)",
-      "meaning": "연극에서 인물이 혼자 속마음을 소리 내어 말하는 대사. 관객은 듣지만 다른 인물은 못 듣는 게 약속인데, 이 장면에서는 로미오가 몰래 들어 버려서 이야기가 움직여요."
+      "word": "초현실주의(쉬르레알리슴)",
+      "meaning": "1920년대 파리에서 시작된 예술 운동. 꿈과 무의식, 우연을 믿고, 낯선 것끼리 붙여 놓는 기법을 즐겨 썼어요."
     },
     "further": [
       {
-        "title": "『로미오와 줄리엣』 전문",
-        "author": "셰익스피어",
-        "why": "닷새 동안 벌어지는 이야기. 2막 2장만 먼저 읽고 영화(1968, 1996)와 견줘 봐도 좋아요."
+        "title": "「거울」",
+        "author": "이상",
+        "why": "한국 초현실주의 시의 대표작. 지난주 「오감도」의 시인이 거울 속 '나'와 악수하지 못해요."
       },
       {
-        "title": "『한여름 밤의 꿈』",
-        "author": "셰익스피어",
-        "why": "같은 무렵에 쓴 사랑 희극. 비극과 희극이 얼마나 가까운지 보여 줘요."
-      },
-      {
-        "title": "『薔薇刑 Ordeal by Roses』",
-        "author": "호소에 에이코 · 미시마 유키오",
-        "why": "오늘의 사진집. 사진가와 소설가가 함께 만든 책이에요."
+        "title": "『말도로르의 노래』",
+        "author": "로트레아몽",
+        "why": "'재봉틀과 우산' 문장이 나오는 책. 초현실주의자들의 성경 같은 책이에요."
       }
     ]
   }

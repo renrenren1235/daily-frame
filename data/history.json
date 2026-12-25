@@ -111,6 +111,14 @@
       "group": "provoke",
       "literature": "셰익스피어 『로미오와 줄리엣』 2막 2장",
       "lit_category": "classic"
+    },
+    {
+      "date": "2026-12-26",
+      "issue": 15,
+      "photographer": "Kansuke Yamamoto",
+      "group": "staged",
+      "literature": "아폴리네르 「미라보 다리」 + 초현실주의",
+      "lit_category": "concept"
     }
   ]
 }
