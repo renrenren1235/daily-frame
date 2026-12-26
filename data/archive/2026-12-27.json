@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-27",
+  "issue": 16,
+  "photographer": {
+    "name_ko": "혼마 다카시",
+    "name_en": "Takashi Homma",
+    "name_ja": "ホンマタカシ",
+    "born": "1962–",
+    "group": "quiet",
+    "tagline": "아무 일도 일어나지 않는 풍경을, 아무 감정 없이 찍는다. 그래서 오래 보게 된다.",
+    "intro": "도쿄에서 태어났다. 1990년대 초 런던에서 잡지 『i-D』 일을 하며 사진을 시작했고, 도쿄 교외의 새 주택가와 아이들을 담담하게 찍은 『TOKYO SUBURBIA 東京郊外』로 1999년 기무라 이헤이 상을 받았다. 그 뒤 후지산, 파도, 숲, 버섯처럼 늘 그 자리에 있는 것을 연작으로 찍어 왔다. 2011년부터는 후쿠시마 원전 사고 뒤 먹을 수 없게 된 숲의 버섯을 찍은 「Mushroom from the Forest」를 이어 갔다.",
+    "why": "처음 고른 목록 속 '조용한 빛' 계열의 마지막 한 사람이에요. 가와우치 린코처럼 맑은 색이지만 훨씬 건조하고 차분해요. 아름다운 버섯과 숲이 사실은 방사능에 오염된 것이라는 걸 알고 나면, 조용한 사진이 다르게 보여요.",
+    "key_works": [
+      "TOKYO SUBURBIA 東京郊外",
+      "New Documentary",
+      "Mushroom from the Forest",
+      "New Waves",
+      "Mount Fuji"
+    ],
+    "images": [
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/579dfde3f09407dfa35a5c17991b828cj/nonaka-hill-takashi-homma-mount-fuji-17-36-2019.jpg",
+        "title": "Mount Fuji 17/36",
+        "year": "2019",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/0b9af308fa687e9b1833252fd51bf6e8j/nonaka-hill-takashi-homma-new-waves-2007.jpg",
+        "title": "New Waves",
+        "year": "2007",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/49908d2f1e25588ec96563faf83b93bc/nonaka-hill-takashi-homma-mushroom-from-the-forest-1-2011.jpg",
+        "title": "Mushroom from the Forest 1",
+        "year": "2011",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/62edded67a5e3c71fe861c735b13c574j/nonaka-hill-takashi-homma-new-waves-2012.jpg",
+        "title": "New Waves",
+        "year": "2012",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/80193451d97aeceb622a7ca08e030ae5/nonaka-hill-takashi-homma-scandinavia-9-2015.jpg",
+        "title": "Scandinavia 9",
+        "year": "2015",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/060f9f3776610865404efe94173cef50/nonaka-hill-takashi-homma-mushroom-from-the-forest-11-2011.jpg",
+        "title": "Mushroom from the Forest 11",
+        "year": "2011",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/37bf6d531e2d2a3c702b8f33585a8b02/nonaka-hill-takashi-homma-fukushima-1-2012.jpg",
+        "title": "Fukushima 1",
+        "year": "2012",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/3b46df2d5594ff3d558f98455a20b0f4/nonaka-hill-takashi-homma-scandinavia-10-2015.jpg",
+        "title": "Scandinavia 10",
+        "year": "2015",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Nonaka-Hill",
+        "url": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+      }
+    ],
+    "source_note": "사진 출처: Nonaka-Hill (nonaka-hill.com)"
+  },
+  "literature": {
+    "kind": "일요일 · 조금 긴 시",
+    "form": "poem",
+    "title": "별 헤는 밤",
+    "author": "윤동주",
+    "author_years": "1917–1945",
+    "year": "1941",
+    "text": "계절이 지나가는 하늘에는\n가을로 가득 차 있습니다.\n\n나는 아무 걱정도 없이\n가을 속의 별들을 다 헤일 듯합니다.\n\n가슴 속에 하나 둘 새겨지는 별을\n이제 다 못 헤는 것은\n쉬이 아침이 오는 까닭이요,\n내일 밤이 남은 까닭이요,\n아직 나의 청춘이 다하지 않은 까닭입니다.\n\n별 하나에 추억과\n별 하나에 사랑과\n별 하나에 쓸쓸함과\n별 하나에 동경과\n별 하나에 시와\n별 하나에 어머니, 어머니,\n\n어머님, 나는 별 하나에 아름다운 말 한마디씩 불러 봅니다. 소학교 때 책상을 같이 했던 아이들의 이름과, 패, 경, 옥, 이런 이국 소녀들의 이름과, 벌써 아기 어머니 된 계집애들의 이름과, 가난한 이웃 사람들의 이름과, 비둘기, 강아지, 토끼, 노새, 노루, '프랑시스 잠', '라이너 마리아 릴케' 이런 시인의 이름을 불러 봅니다.\n\n이네들은 너무나 멀리 있습니다.\n별이 아슬히 멀듯이.\n\n어머님,\n그리고 당신은 멀리 북간도에 계십니다.\n\n나는 무엇인지 그리워\n이 많은 별빛이 내린 언덕 위에\n내 이름자를 써 보고\n흙으로 덮어 버리었습니다.\n\n딴은 밤을 새워 우는 벌레는\n부끄러운 이름을 슬퍼하는 까닭입니다.\n\n그러나 겨울이 지나고 나의 별에도 봄이 오면\n무덤 위에 파란 잔디가 피어나듯이\n내 이름자 묻힌 언덕 위에도\n자랑처럼 풀이 무성할 거외다.",
+    "source_note": "『하늘과 바람과 별과 시』(1948) 수록. 저작권 보호 기간이 끝난 작품입니다.",
+    "notes": [
+      "월요일 「자화상」의 시인 윤동주로 한 주를 닫아요. 우물 속 '한 사나이'를 바라보던 그가, 이번에는 밤하늘의 별을 하나씩 세요.",
+      "'별 하나에 추억과 / 별 하나에 사랑과…'처럼 같은 틀을 되풀이하며 그리운 것을 늘어놓아요. 친구, 이웃, 동물, 좋아하는 시인(릴케)까지, 모두 '너무나 멀리' 있어요.",
+      "언덕에 자기 이름을 쓰고 흙으로 덮어요. 일제 강점기, 이름조차 마음대로 쓸 수 없던 때의 부끄러움과 슬픔이에요. 하지만 마지막 연에서 '봄이 오면 풀이 무성할' 거라고 믿어요.",
+      "오늘 TV의 혼마 다카시는 사고 뒤의 숲과 버섯을 찍었어요. 상처 입은 땅에도 계절은 돌아와요. 한 해를 닫는 일요일, 마지막 연을 소리 내어 읽어 보세요."
+    ],
+    "question": "올해 나만의 '별 하나'에 불러 보고 싶은 이름은 누구, 혹은 무엇인가요?",
+    "term": {
+      "word": "열거법",
+      "meaning": "비슷한 말이나 구절을 죽 늘어놓아 뜻을 넓히고 감정을 쌓는 표현법. '별 하나에 ○○과'가 대표적이에요. 늘어놓을수록 그리움이 점점 커져요."
+    },
+    "further": [
+      {
+        "title": "「서시」",
+        "author": "윤동주",
+        "why": "'죽는 날까지 하늘을 우러러'. 같은 시집 맨 앞에 놓인 시. 「별 헤는 밤」과 함께 외워 두면 좋아요."
+      },
+      {
+        "title": "『젊은 시인에게 보내는 편지』",
+        "author": "라이너 마리아 릴케",
+        "why": "윤동주가 별 하나에 이름을 부른 시인. 시를 쓰는 마음에 대한 짧은 편지글이에요."
+      }
+    ],
+    "columns": 2
+  }
+}

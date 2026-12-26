@@ -89,6 +89,7 @@
     "form": "poem | prose",
     "title": "", "author": "", "author_years": "", "year": "",
     "original": "외국 작품일 때만 원문",
+    "columns": "선택. 원문 없는 긴 시가 A4를 넘치면 2 (연 단위로 두 단에 나눠 찍음)",
     "text": "본문 (줄바꿈은 \n)",
     "source_note": "출처, 번역자 표기(예: 번역 Claude), 저작권 상태",
     "notes": ["읽는 법"],

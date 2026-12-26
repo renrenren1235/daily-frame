@@ -1,119 +1,120 @@
 {
-  "date": "2026-12-26",
-  "issue": 15,
+  "date": "2026-12-27",
+  "issue": 16,
   "photographer": {
-    "name_ko": "야마모토 간스케",
-    "name_en": "Kansuke Yamamoto",
-    "name_ja": "山本悍右",
-    "born": "1914–1987",
-    "group": "staged",
-    "tagline": "바닷가 계단 위의 전화기. 사진으로 쓴 초현실주의 시.",
-    "intro": "나고야에서 태어나 평생 나고야에서 활동한 사진가이자 시인. 1930년대 유럽의 초현실주의를 받아들여, 엉뚱한 사물을 낯선 곳에 놓고 찍거나 사진을 오리고 겹쳐 꿈 같은 장면을 만들었다. 1938년 초현실주의 잡지 『밤의 분수(夜の噴水)』를 냈다가 전쟁 중 당국의 탄압을 받기도 했다. 전쟁이 끝난 뒤에도 1980년대까지 실험을 이어 갔다.",
-    "why": "오늘은 목록 밖의 새 사진가예요. 야나기 미와, 모리무라 야스마사처럼 장면을 '만드는' 사진의 일본 할아버지뻘이에요. 사흘 전 모리무라, 어제 호소에 에이코의 연출 사진이 어디서 왔는지 거슬러 올라가 보는 날이에요.",
+    "name_ko": "혼마 다카시",
+    "name_en": "Takashi Homma",
+    "name_ja": "ホンマタカシ",
+    "born": "1962–",
+    "group": "quiet",
+    "tagline": "아무 일도 일어나지 않는 풍경을, 아무 감정 없이 찍는다. 그래서 오래 보게 된다.",
+    "intro": "도쿄에서 태어났다. 1990년대 초 런던에서 잡지 『i-D』 일을 하며 사진을 시작했고, 도쿄 교외의 새 주택가와 아이들을 담담하게 찍은 『TOKYO SUBURBIA 東京郊外』로 1999년 기무라 이헤이 상을 받았다. 그 뒤 후지산, 파도, 숲, 버섯처럼 늘 그 자리에 있는 것을 연작으로 찍어 왔다. 2011년부터는 후쿠시마 원전 사고 뒤 먹을 수 없게 된 숲의 버섯을 찍은 「Mushroom from the Forest」를 이어 갔다.",
+    "why": "처음 고른 목록 속 '조용한 빛' 계열의 마지막 한 사람이에요. 가와우치 린코처럼 맑은 색이지만 훨씬 건조하고 차분해요. 아름다운 버섯과 숲이 사실은 방사능에 오염된 것이라는 걸 알고 나면, 조용한 사진이 다르게 보여요.",
     "key_works": [
-      "夜の噴水 Night Fountain",
-      "Landscape",
-      "The Desert's Nest",
-      "I'd Like to Think While Inside the Body of a Horse"
+      "TOKYO SUBURBIA 東京郊外",
+      "New Documentary",
+      "Mushroom from the Forest",
+      "New Waves",
+      "Mount Fuji"
     ],
     "images": [
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/e491f5a3c47ad52a132c32f8a3dd7243j/michaelhoppengallery-kansuke-yamamoto-landscape-1940.jpg",
-        "title": "Landscape",
-        "year": "1940",
-        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/579dfde3f09407dfa35a5c17991b828cj/nonaka-hill-takashi-homma-mount-fuji-17-36-2019.jpg",
+        "title": "Mount Fuji 17/36",
+        "year": "2019",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/10793c3a2715480bdc04038c33e007afj/michaelhoppengallery-kansuke-yamamoto-i-d-like-to-think-while-inside-the-body-of-a-horse-1964.jpg",
-        "title": "I'd Like to Think While Inside the Body of a Horse",
-        "year": "1964",
-        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/0b9af308fa687e9b1833252fd51bf6e8j/nonaka-hill-takashi-homma-new-waves-2007.jpg",
+        "title": "New Waves",
+        "year": "2007",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/e6b2bbae1b100c8ef8df4838dfc88e41j/michaelhoppengallery-kansuke-yamamoto-untitled-1940.jpg",
-        "title": "Untitled",
-        "year": "1940",
-        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/49908d2f1e25588ec96563faf83b93bc/nonaka-hill-takashi-homma-mushroom-from-the-forest-1-2011.jpg",
+        "title": "Mushroom from the Forest 1",
+        "year": "2011",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/c6271f708c41e4b3d9a098a75deab851j/michaelhoppengallery-kansuke-yamamoto-the-desert-s-nest-1956.jpg",
-        "title": "The Desert's Nest",
-        "year": "1956",
-        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/62edded67a5e3c71fe861c735b13c574j/nonaka-hill-takashi-homma-new-waves-2012.jpg",
+        "title": "New Waves",
+        "year": "2012",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/21c64573b0a90ee66e78fdacd7e89827j/michaelhoppengallery-kansuke-yamamoto-icarus-s-episode-1949.jpg",
-        "title": "Icarus's Episode",
-        "year": "1949",
-        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/80193451d97aeceb622a7ca08e030ae5/nonaka-hill-takashi-homma-scandinavia-9-2015.jpg",
+        "title": "Scandinavia 9",
+        "year": "2015",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/f8a06d06cce343030fc6ebc5e1a6bdf0j/michaelhoppengallery-kansuke-yamamoto-oval-landscape-1963.jpg",
-        "title": "Oval Landscape",
-        "year": "1963",
-        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/060f9f3776610865404efe94173cef50/nonaka-hill-takashi-homma-mushroom-from-the-forest-11-2011.jpg",
+        "title": "Mushroom from the Forest 11",
+        "year": "2011",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/980b1e000a26eed882045ab8f6f7d3f7j/michaelhoppengallery-kansuke-yamamoto-untitled-1932-1933.jpg",
-        "title": "Untitled",
-        "year": "1932–33",
-        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/37bf6d531e2d2a3c702b8f33585a8b02/nonaka-hill-takashi-homma-fukushima-1-2012.jpg",
+        "title": "Fukushima 1",
+        "year": "2012",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/089ea74a96a23a691d9c48d4b78e192bj/michaelhoppengallery-kansuke-yamamoto-field-rabbit-1963.jpg",
-        "title": "Field Rabbit",
-        "year": "1963",
-        "credit": "© Estate of Kansuke Yamamoto / Michael Hoppen Gallery",
-        "source": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/3b46df2d5594ff3d558f98455a20b0f4/nonaka-hill-takashi-homma-scandinavia-10-2015.jpg",
+        "title": "Scandinavia 10",
+        "year": "2015",
+        "credit": "© Takashi Homma / Nonaka-Hill",
+        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
       }
     ],
     "links": [
       {
-        "label": "Michael Hoppen Gallery",
-        "url": "https://www.michaelhoppengallery.com/artists/757-kansuke-yamamoto/works/"
+        "label": "Nonaka-Hill",
+        "url": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
       }
     ],
-    "source_note": "사진 출처: Michael Hoppen Gallery (michaelhoppengallery.com)"
+    "source_note": "사진 출처: Nonaka-Hill (nonaka-hill.com)"
   },
   "literature": {
-    "kind": "토요일 · 문학 개념 + 짧은 시",
+    "kind": "일요일 · 조금 긴 시",
     "form": "poem",
-    "title": "미라보 다리 (Le Pont Mirabeau)",
-    "author": "기욤 아폴리네르 Guillaume Apollinaire",
-    "author_years": "1880–1918",
-    "year": "1912 (『알코올』 1913)",
-    "original": "Sous le pont Mirabeau coule la Seine\n      Et nos amours\n   Faut-il qu'il m'en souvienne\nLa joie venait toujours après la peine\n\n   Vienne la nuit sonne l'heure\n   Les jours s'en vont je demeure\n\nLes mains dans les mains restons face à face\n      Tandis que sous\n   Le pont de nos bras passe\nDes éternels regards l'onde si lasse\n\n   Vienne la nuit sonne l'heure\n   Les jours s'en vont je demeure\n\nL'amour s'en va comme cette eau courante\n      L'amour s'en va\n   Comme la vie est lente\nEt comme l'Espérance est violente\n\n   Vienne la nuit sonne l'heure\n   Les jours s'en vont je demeure\n\nPassent les jours et passent les semaines\n      Ni temps passé\n   Ni les amours reviennent\nSous le pont Mirabeau coule la Seine\n\n   Vienne la nuit sonne l'heure\n   Les jours s'en vont je demeure",
-    "text": "미라보 다리 아래 센강이 흐르고\n      우리의 사랑도\n   나는 기억해야 하는가\n기쁨은 언제나 괴로움 뒤에 왔음을\n\n   밤이여 오라 종이여 울려라\n   날들은 가고 나는 남는다\n\n손에 손을 잡고 얼굴을 마주하자\n      그사이 우리\n   팔이 이룬 다리 아래로\n영원한 눈길에 지친 물결이 흘러가는 동안\n\n   밤이여 오라 종이여 울려라\n   날들은 가고 나는 남는다\n\n사랑은 가 버린다 이 흐르는 물처럼\n      사랑은 가 버린다\n   삶은 어찌 이리 느리고\n희망은 어찌 이리 격렬한가\n\n   밤이여 오라 종이여 울려라\n   날들은 가고 나는 남는다\n\n날들이 지나고 주일들이 지나도\n      지난 시간도\n   사랑도 돌아오지 않고\n미라보 다리 아래 센강이 흐른다\n\n   밤이여 오라 종이여 울려라\n   날들은 가고 나는 남는다",
-    "source_note": "시집 『알코올 Alcools』 수록. 원작과 번역 모두 저작권 보호 기간이 끝났어요. 번역 Claude.",
+    "title": "별 헤는 밤",
+    "author": "윤동주",
+    "author_years": "1917–1945",
+    "year": "1941",
+    "text": "계절이 지나가는 하늘에는\n가을로 가득 차 있습니다.\n\n나는 아무 걱정도 없이\n가을 속의 별들을 다 헤일 듯합니다.\n\n가슴 속에 하나 둘 새겨지는 별을\n이제 다 못 헤는 것은\n쉬이 아침이 오는 까닭이요,\n내일 밤이 남은 까닭이요,\n아직 나의 청춘이 다하지 않은 까닭입니다.\n\n별 하나에 추억과\n별 하나에 사랑과\n별 하나에 쓸쓸함과\n별 하나에 동경과\n별 하나에 시와\n별 하나에 어머니, 어머니,\n\n어머님, 나는 별 하나에 아름다운 말 한마디씩 불러 봅니다. 소학교 때 책상을 같이 했던 아이들의 이름과, 패, 경, 옥, 이런 이국 소녀들의 이름과, 벌써 아기 어머니 된 계집애들의 이름과, 가난한 이웃 사람들의 이름과, 비둘기, 강아지, 토끼, 노새, 노루, '프랑시스 잠', '라이너 마리아 릴케' 이런 시인의 이름을 불러 봅니다.\n\n이네들은 너무나 멀리 있습니다.\n별이 아슬히 멀듯이.\n\n어머님,\n그리고 당신은 멀리 북간도에 계십니다.\n\n나는 무엇인지 그리워\n이 많은 별빛이 내린 언덕 위에\n내 이름자를 써 보고\n흙으로 덮어 버리었습니다.\n\n딴은 밤을 새워 우는 벌레는\n부끄러운 이름을 슬퍼하는 까닭입니다.\n\n그러나 겨울이 지나고 나의 별에도 봄이 오면\n무덤 위에 파란 잔디가 피어나듯이\n내 이름자 묻힌 언덕 위에도\n자랑처럼 풀이 무성할 거외다.",
+    "source_note": "『하늘과 바람과 별과 시』(1948) 수록. 저작권 보호 기간이 끝난 작품입니다.",
     "notes": [
-      "오늘의 개념은 '초현실주의'. 이 말을 처음 만든 사람이 아폴리네르예요(1917). 이성보다 꿈과 우연을 믿는 예술이에요.",
-      "초현실주의자들이 좋아한 문장: '해부대 위 재봉틀과 우산의 우연한 만남처럼 아름다운'(로트레아몽). 상관없는 것끼리 만나면 새 현실이 생겨요.",
-      "이 시는 꿈보다 노래에 가까워요. 사랑이 센강처럼 흘러가고 '날들은 가고 나는 남는다'가 네 번 돌아와요. 한 해가 저무는 지금 읽기 좋아요.",
-      "오늘 TV의 야마모토 간스케는 바닷가 계단에 전화기를 놓았어요. '재봉틀과 우산'을 사진으로 옮긴 셈이에요."
+      "월요일 「자화상」의 시인 윤동주로 한 주를 닫아요. 우물 속 '한 사나이'를 바라보던 그가, 이번에는 밤하늘의 별을 하나씩 세요.",
+      "'별 하나에 추억과 / 별 하나에 사랑과…'처럼 같은 틀을 되풀이하며 그리운 것을 늘어놓아요. 친구, 이웃, 동물, 좋아하는 시인(릴케)까지, 모두 '너무나 멀리' 있어요.",
+      "언덕에 자기 이름을 쓰고 흙으로 덮어요. 일제 강점기, 이름조차 마음대로 쓸 수 없던 때의 부끄러움과 슬픔이에요. 하지만 마지막 연에서 '봄이 오면 풀이 무성할' 거라고 믿어요.",
+      "오늘 TV의 혼마 다카시는 사고 뒤의 숲과 버섯을 찍었어요. 상처 입은 땅에도 계절은 돌아와요. 한 해를 닫는 일요일, 마지막 연을 소리 내어 읽어 보세요."
     ],
-    "question": "서로 아무 상관 없는 물건 두 개를 골라 한 장면에 놓아 보세요. 어떤 이야기가 생기나요?",
+    "question": "올해 나만의 '별 하나'에 불러 보고 싶은 이름은 누구, 혹은 무엇인가요?",
     "term": {
-      "word": "초현실주의(쉬르레알리슴)",
-      "meaning": "1920년대 파리에서 시작된 예술 운동. 꿈과 무의식, 우연을 믿고, 낯선 것끼리 붙여 놓는 기법을 즐겨 썼어요."
+      "word": "열거법",
+      "meaning": "비슷한 말이나 구절을 죽 늘어놓아 뜻을 넓히고 감정을 쌓는 표현법. '별 하나에 ○○과'가 대표적이에요. 늘어놓을수록 그리움이 점점 커져요."
     },
     "further": [
       {
-        "title": "「거울」",
-        "author": "이상",
-        "why": "한국 초현실주의 시의 대표작. 지난주 「오감도」의 시인이 거울 속 '나'와 악수하지 못해요."
+        "title": "「서시」",
+        "author": "윤동주",
+        "why": "'죽는 날까지 하늘을 우러러'. 같은 시집 맨 앞에 놓인 시. 「별 헤는 밤」과 함께 외워 두면 좋아요."
       },
       {
-        "title": "『말도로르의 노래』",
-        "author": "로트레아몽",
-        "why": "'재봉틀과 우산' 문장이 나오는 책. 초현실주의자들의 성경 같은 책이에요."
+        "title": "『젊은 시인에게 보내는 편지』",
+        "author": "라이너 마리아 릴케",
+        "why": "윤동주가 별 하나에 이름을 부른 시인. 시를 쓰는 마음에 대한 짧은 편지글이에요."
       }
-    ]
+    ],
+    "columns": 2
   }
 }

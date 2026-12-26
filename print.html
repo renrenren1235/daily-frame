@@ -30,6 +30,8 @@
   .text { white-space: pre-wrap; font-size: 11.5pt; line-height: 1.8; }
   .text.orig { font-family: "Noto Serif", serif; font-size: 11pt; line-height: 1.85; color: #333; }
   .body.prose .text { text-indent: 0; font-size: 11pt; line-height: 1.9; text-align: justify; }
+  .text.cols { column-count: 2; column-gap: 10mm; white-space: normal; }
+  .text.cols .stanza { white-space: pre-wrap; break-inside: avoid; margin-bottom: 1.8em; }
   .src { margin-top: 3mm; font-size: 8pt; color: #888; }
 
   .notes { margin-top: 6mm; padding-top: 4mm; border-top: .2mm solid #bbb; }
@@ -127,6 +129,10 @@ window.addEventListener('resize', fit);
     const o = document.createElement('div'); o.className = 'text orig'; o.textContent = L.original;
     const t = document.createElement('div'); t.className = 'text'; t.textContent = L.text;
     body.append(o, t);
+  } else if (L.columns === 2) {
+    const t = document.createElement('div'); t.className = 'text cols';
+    L.text.split(/\n\s*\n/).forEach(st => { const d = document.createElement('div'); d.className = 'stanza'; d.textContent = st; t.append(d); });
+    body.append(t);
   } else {
     const t = document.createElement('div'); t.className = 'text'; t.textContent = L.text;
     body.append(t);
