@@ -127,6 +127,14 @@
       "group": "quiet",
       "literature": "윤동주 「별 헤는 밤」",
       "lit_category": "long_poem"
+    },
+    {
+      "date": "2026-12-28",
+      "issue": 17,
+      "photographer": "Kikuji Kawada",
+      "group": "provoke",
+      "literature": "이육사 「광야」",
+      "lit_category": "korean_poem"
     }
   ]
 }

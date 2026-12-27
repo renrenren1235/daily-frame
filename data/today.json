@@ -1,120 +1,123 @@
 {
-  "date": "2026-12-27",
-  "issue": 16,
+  "date": "2026-12-28",
+  "issue": 17,
   "photographer": {
-    "name_ko": "혼마 다카시",
-    "name_en": "Takashi Homma",
-    "name_ja": "ホンマタカシ",
-    "born": "1962–",
-    "group": "quiet",
-    "tagline": "아무 일도 일어나지 않는 풍경을, 아무 감정 없이 찍는다. 그래서 오래 보게 된다.",
-    "intro": "도쿄에서 태어났다. 1990년대 초 런던에서 잡지 『i-D』 일을 하며 사진을 시작했고, 도쿄 교외의 새 주택가와 아이들을 담담하게 찍은 『TOKYO SUBURBIA 東京郊外』로 1999년 기무라 이헤이 상을 받았다. 그 뒤 후지산, 파도, 숲, 버섯처럼 늘 그 자리에 있는 것을 연작으로 찍어 왔다. 2011년부터는 후쿠시마 원전 사고 뒤 먹을 수 없게 된 숲의 버섯을 찍은 「Mushroom from the Forest」를 이어 갔다.",
-    "why": "처음 고른 목록 속 '조용한 빛' 계열의 마지막 한 사람이에요. 가와우치 린코처럼 맑은 색이지만 훨씬 건조하고 차분해요. 아름다운 버섯과 숲이 사실은 방사능에 오염된 것이라는 걸 알고 나면, 조용한 사진이 다르게 보여요.",
+    "name_ko": "가와다 기쿠지",
+    "name_en": "Kikuji Kawada",
+    "name_ja": "川田喜久治",
+    "born": "1933–",
+    "group": "provoke",
+    "tagline": "전쟁의 얼룩에서 일식의 하늘까지. 한 나라의 기억을 지도처럼 찍는다.",
+    "intro": "이바라키현에서 태어났다. 1959년 도마쓰 쇼메이, 호소에 에이코 등과 사진가 그룹 VIVO를 만들었다. 1965년 사진집 『지도(地図)』에서 히로시마 원폭 돔 천장의 얼룩, 구겨진 일장기, 미국 담배 럭키 스트라이크 같은 사물로 전쟁과 점령의 기억을 그려 냈다. 쇼와 시대가 저물던 1980년대 말에는 일식과 달, 도쿄의 하늘을 찍은 『라스트 코즈몰로지』를 남겼다.",
+    "why": "오늘은 목록 밖의 새 사진가예요. 사흘 전 호소에 에이코, 지난주 도마쓰 쇼메이와 함께 VIVO를 만든 사람이라, 모리야마 다이도 계열의 뿌리에 있어요. 거친 흑백인데 사람 대신 얼룩과 하늘을 찍는다는 점이 달라요.",
     "key_works": [
-      "TOKYO SUBURBIA 東京郊外",
-      "New Documentary",
-      "Mushroom from the Forest",
-      "New Waves",
-      "Mount Fuji"
+      "地図 The Map",
+      "聖なる世界 Sacré Atavism",
+      "ロス・カプリチョス Los Caprichos",
+      "The Last Cosmology"
     ],
     "images": [
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/579dfde3f09407dfa35a5c17991b828cj/nonaka-hill-takashi-homma-mount-fuji-17-36-2019.jpg",
-        "title": "Mount Fuji 17/36",
-        "year": "2019",
-        "credit": "© Takashi Homma / Nonaka-Hill",
-        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/4d947ac3e23812b0cf15df1cc0537cc8j/michaelhoppengallery-kikuji-kawada-the-last-eclipse-of-the-sun-in-20th-century-japan-11-23am-18-march-1988.jpg",
+        "title": "The Last Eclipse of the Sun in 20th Century Japan, 11:23am, 18 March",
+        "year": "1988",
+        "credit": "© Kikuji Kawada / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/26-kikuji-kawada/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/0b9af308fa687e9b1833252fd51bf6e8j/nonaka-hill-takashi-homma-new-waves-2007.jpg",
-        "title": "New Waves",
-        "year": "2007",
-        "credit": "© Takashi Homma / Nonaka-Hill",
-        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/09f10fd89635a7f91c484b0607060068j/michaelhoppengallery-kikuji-kawada-lucky-strike-from-chizu-the-map-1960-65.jpg",
+        "title": "Lucky Strike, from Chizu (The Map)",
+        "year": "1960–65",
+        "credit": "© Kikuji Kawada / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/26-kikuji-kawada/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/49908d2f1e25588ec96563faf83b93bc/nonaka-hill-takashi-homma-mushroom-from-the-forest-1-2011.jpg",
-        "title": "Mushroom from the Forest 1",
-        "year": "2011",
-        "credit": "© Takashi Homma / Nonaka-Hill",
-        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/73ceba168e38a5de5b5e33a383da4cd1j/michaelhoppengallery-kikuji-kawada-the-sun-and-clouds-tokyo-1988.jpg",
+        "title": "The Sun and Clouds, Tokyo",
+        "year": "1988",
+        "credit": "© Kikuji Kawada / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/26-kikuji-kawada/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/62edded67a5e3c71fe861c735b13c574j/nonaka-hill-takashi-homma-new-waves-2012.jpg",
-        "title": "New Waves",
-        "year": "2012",
-        "credit": "© Takashi Homma / Nonaka-Hill",
-        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/7c1be68170e621d50a2a896674709a03j/michaelhoppengallery-kikuji-kawada-hinomaru-the-japanese-national-flag-1962.jpg",
+        "title": "Hinomaru (The Japanese National Flag)",
+        "year": "1962",
+        "credit": "© Kikuji Kawada / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/26-kikuji-kawada/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/80193451d97aeceb622a7ca08e030ae5/nonaka-hill-takashi-homma-scandinavia-9-2015.jpg",
-        "title": "Scandinavia 9",
-        "year": "2015",
-        "credit": "© Takashi Homma / Nonaka-Hill",
-        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/ab6af51c625edc2e9d2385c4c93f7e79j/michaelhoppengallery-kikuji-kawada-a-crescent-and-tv-aerial-tokyo-1988.jpg",
+        "title": "A Crescent and TV Aerial, Tokyo",
+        "year": "1988",
+        "credit": "© Kikuji Kawada / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/26-kikuji-kawada/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/060f9f3776610865404efe94173cef50/nonaka-hill-takashi-homma-mushroom-from-the-forest-11-2011.jpg",
-        "title": "Mushroom from the Forest 11",
-        "year": "2011",
-        "credit": "© Takashi Homma / Nonaka-Hill",
-        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/b816cf37b86f6eca3a0c5f6aa2ee4878j/michaelhoppengallery-kikuji-kawada-helio-spot-and-a-helicopter-tokyo-1990.jpg",
+        "title": "Helio Spot and a Helicopter, Tokyo",
+        "year": "1990",
+        "credit": "© Kikuji Kawada / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/26-kikuji-kawada/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/37bf6d531e2d2a3c702b8f33585a8b02/nonaka-hill-takashi-homma-fukushima-1-2012.jpg",
-        "title": "Fukushima 1",
-        "year": "2012",
-        "credit": "© Takashi Homma / Nonaka-Hill",
-        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/ffef99e342bc29aee5eb56379fbbf82ej/michaelhoppengallery-kikuji-kawada-the-last-golden-ring-eclipse-in-japan-yomitanson-okinawa-japan-1987.jpg",
+        "title": "The Last Golden Ring Eclipse in Japan, Yomitanson, Okinawa",
+        "year": "1987",
+        "credit": "© Kikuji Kawada / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/26-kikuji-kawada/works/"
       },
       {
-        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/nonakahill/images/view/3b46df2d5594ff3d558f98455a20b0f4/nonaka-hill-takashi-homma-scandinavia-10-2015.jpg",
-        "title": "Scandinavia 10",
-        "year": "2015",
-        "credit": "© Takashi Homma / Nonaka-Hill",
-        "source": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/michaelhoppengallery/images/view/f0750d82f58a265aac354e4c2e9aee64j/michaelhoppengallery-kikuji-kawada-matira-point-1994.jpg",
+        "title": "Matira Point",
+        "year": "1994",
+        "credit": "© Kikuji Kawada / Michael Hoppen Gallery",
+        "source": "https://www.michaelhoppengallery.com/artists/26-kikuji-kawada/works/"
       }
     ],
     "links": [
       {
-        "label": "Nonaka-Hill",
-        "url": "https://www.nonaka-hill.com/artists/162-takashi-homma/works/"
+        "label": "Michael Hoppen Gallery",
+        "url": "https://www.michaelhoppengallery.com/artists/26-kikuji-kawada/works/"
       }
     ],
-    "source_note": "사진 출처: Nonaka-Hill (nonaka-hill.com)"
+    "source_note": "사진 출처: Michael Hoppen Gallery (michaelhoppengallery.com)"
   },
   "literature": {
-    "kind": "일요일 · 조금 긴 시",
+    "kind": "오늘의 시 · 한국 현대시",
     "form": "poem",
-    "title": "별 헤는 밤",
-    "author": "윤동주",
-    "author_years": "1917–1945",
-    "year": "1941",
-    "text": "계절이 지나가는 하늘에는\n가을로 가득 차 있습니다.\n\n나는 아무 걱정도 없이\n가을 속의 별들을 다 헤일 듯합니다.\n\n가슴 속에 하나 둘 새겨지는 별을\n이제 다 못 헤는 것은\n쉬이 아침이 오는 까닭이요,\n내일 밤이 남은 까닭이요,\n아직 나의 청춘이 다하지 않은 까닭입니다.\n\n별 하나에 추억과\n별 하나에 사랑과\n별 하나에 쓸쓸함과\n별 하나에 동경과\n별 하나에 시와\n별 하나에 어머니, 어머니,\n\n어머님, 나는 별 하나에 아름다운 말 한마디씩 불러 봅니다. 소학교 때 책상을 같이 했던 아이들의 이름과, 패, 경, 옥, 이런 이국 소녀들의 이름과, 벌써 아기 어머니 된 계집애들의 이름과, 가난한 이웃 사람들의 이름과, 비둘기, 강아지, 토끼, 노새, 노루, '프랑시스 잠', '라이너 마리아 릴케' 이런 시인의 이름을 불러 봅니다.\n\n이네들은 너무나 멀리 있습니다.\n별이 아슬히 멀듯이.\n\n어머님,\n그리고 당신은 멀리 북간도에 계십니다.\n\n나는 무엇인지 그리워\n이 많은 별빛이 내린 언덕 위에\n내 이름자를 써 보고\n흙으로 덮어 버리었습니다.\n\n딴은 밤을 새워 우는 벌레는\n부끄러운 이름을 슬퍼하는 까닭입니다.\n\n그러나 겨울이 지나고 나의 별에도 봄이 오면\n무덤 위에 파란 잔디가 피어나듯이\n내 이름자 묻힌 언덕 위에도\n자랑처럼 풀이 무성할 거외다.",
-    "source_note": "『하늘과 바람과 별과 시』(1948) 수록. 저작권 보호 기간이 끝난 작품입니다.",
+    "title": "광야",
+    "author": "이육사",
+    "author_years": "1904–1944",
+    "year": "1945 (유고)",
+    "text": "까마득한 날에\n하늘이 처음 열리고\n어데 닭 우는 소리 들렸으랴\n\n모든 산맥들이\n바다를 연모해 휘달릴 때도\n차마 이곳을 범하던 못하였으리라\n\n끊임없는 광음을\n부지런한 계절이 피어선 지고\n큰 강물이 비로소 길을 열었다\n\n지금 눈 내리고\n매화 향기 홀로 아득하니\n내 여기 가난한 노래의 씨를 뿌려라\n\n다시 천고의 뒤에\n백마 타고 오는 초인이 있어\n이 광야에서 목놓아 부르게 하리라",
+    "source_note": "시인이 베이징 감옥에서 숨진 뒤 1945년 12월 발표. 저작권 보호 기간이 끝난 작품입니다.",
     "notes": [
-      "월요일 「자화상」의 시인 윤동주로 한 주를 닫아요. 우물 속 '한 사나이'를 바라보던 그가, 이번에는 밤하늘의 별을 하나씩 세요.",
-      "'별 하나에 추억과 / 별 하나에 사랑과…'처럼 같은 틀을 되풀이하며 그리운 것을 늘어놓아요. 친구, 이웃, 동물, 좋아하는 시인(릴케)까지, 모두 '너무나 멀리' 있어요.",
-      "언덕에 자기 이름을 쓰고 흙으로 덮어요. 일제 강점기, 이름조차 마음대로 쓸 수 없던 때의 부끄러움과 슬픔이에요. 하지만 마지막 연에서 '봄이 오면 풀이 무성할' 거라고 믿어요.",
-      "오늘 TV의 혼마 다카시는 사고 뒤의 숲과 버섯을 찍었어요. 상처 입은 땅에도 계절은 돌아와요. 한 해를 닫는 일요일, 마지막 연을 소리 내어 읽어 보세요."
+      "이육사는 독립운동으로 여러 차례 옥에 갇혔고, 해방을 한 해 앞두고 감옥에서 세상을 떠났어요. '육사'라는 이름도 수인 번호 264에서 따왔다고 전해져요.",
+      "시간이 아주 크게 흘러가요. 1–3연은 하늘이 처음 열리던 먼 과거, 4연은 '지금', 5연은 '천고의 뒤' 미래예요. 수만 년의 시간 한가운데 시인이 서 있어요.",
+      "'지금 눈 내리고 / 매화 향기 홀로 아득하니'. 혹독한 겨울은 일제 강점기, 눈 속에 피는 매화는 꺾이지 않는 마음이에요. 지난 목요일 이색 시조 속 '매화'와도 이어져요.",
+      "오늘 TV의 가와다 기쿠지는 전쟁의 흔적과 일식, 달, 하늘을 찍었어요. 한 시대가 끝나고 다른 시대가 오는 순간을, 시인은 시로, 사진가는 하늘로 붙잡았어요."
     ],
-    "question": "올해 나만의 '별 하나'에 불러 보고 싶은 이름은 누구, 혹은 무엇인가요?",
+    "question": "내가 지금 뿌리고 싶은 '가난한 노래의 씨'는 무엇인가요? 내년의 나에게 한 줄을 남겨 보세요.",
     "term": {
-      "word": "열거법",
-      "meaning": "비슷한 말이나 구절을 죽 늘어놓아 뜻을 넓히고 감정을 쌓는 표현법. '별 하나에 ○○과'가 대표적이에요. 늘어놓을수록 그리움이 점점 커져요."
+      "word": "시상(詩想) 전개",
+      "meaning": "시 속에서 생각과 이미지가 펼쳐지는 순서. 「광야」는 과거 → 현재 → 미래로 시간을 따라가며, 맨 끝에 가장 큰 희망을 놓았어요."
     },
     "further": [
       {
-        "title": "「서시」",
-        "author": "윤동주",
-        "why": "'죽는 날까지 하늘을 우러러'. 같은 시집 맨 앞에 놓인 시. 「별 헤는 밤」과 함께 외워 두면 좋아요."
+        "title": "「절정」",
+        "author": "이육사",
+        "why": "'겨울은 강철로 된 무지갠가 보다'. 짧지만 「광야」만큼 강한, 이육사의 또 다른 대표작."
       },
       {
-        "title": "『젊은 시인에게 보내는 편지』",
-        "author": "라이너 마리아 릴케",
-        "why": "윤동주가 별 하나에 이름을 부른 시인. 시를 쓰는 마음에 대한 짧은 편지글이에요."
+        "title": "「청포도」",
+        "author": "이육사",
+        "why": "'내 고장 칠월은 청포도가 익어 가는 시절'. 같은 시인의 부드러운 쪽 얼굴이에요."
+      },
+      {
+        "title": "『地図 The Map』",
+        "author": "가와다 기쿠지",
+        "why": "오늘의 사진집. 전후 일본 사진집 가운데 가장 아름답게 만든 책으로 꼽혀요."
       }
-    ],
-    "columns": 2
+    ]
   }
 }
