@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-29",
+  "issue": 18,
+  "photographer": {
+    "name_ko": "사와다 도모코",
+    "name_en": "Tomoko Sawada",
+    "name_ja": "澤田知子",
+    "born": "1977–",
+    "group": "staged",
+    "tagline": "400장의 증명사진, 30명의 신부. 모두 그녀 한 사람이다.",
+    "intro": "고베에서 태어났다. 대학 시절 즉석 증명사진 부스에서 화장과 머리 모양을 바꿔 가며 400번 다른 사람이 되어 찍은 「ID400」으로 주목받았다. 맞선 사진(「OMIAI♡」), 교복 단체 사진, 신부 사진처럼 사회가 정해 준 '틀' 속에서 매번 다른 얼굴을 연기한다. 2004년 기무라 이헤이 상과 ICP 인피니티 상을 받았다.",
+    "why": "처음 고른 목록 속 야나기 미와 계열 사진가예요. 지난주 모리무라 야스마사가 명화 속 인물로 변했다면, 사와다는 '평범한 여자들'로 변해요. 똑같아 보이는 케첩 병이 하나하나 조금씩 다른 「Sign」도 같은 질문, '나는 몇 명인가'를 던져요.",
+    "key_works": [
+      "ID400",
+      "OMIAI♡",
+      "School Days",
+      "Bride",
+      "Sign"
+    ],
+    "images": [
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/89b24d1749c0fc310704bbe4af88528dj/rosegallery-tomoko-sawada-bride-thirty-2007.jpg",
+        "title": "Bride (Thirty)",
+        "year": "2007",
+        "credit": "© Tomoko Sawada / ROSEGALLERY",
+        "source": "https://www.rosegallery.net/artists/54-tomoko-sawada/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/2831c720d41d2c47a95a7042ff4e7dc7j/rosegallery-tomoko-sawada-doll-2-from-the-series-early-days-1996.jpg",
+        "title": "Doll 2, from Early Days",
+        "year": "1996",
+        "credit": "© Tomoko Sawada / ROSEGALLERY",
+        "source": "https://www.rosegallery.net/artists/54-tomoko-sawada/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/0e873214780a6b0caae1956c4fc47f85j/rosegallery-tomoko-sawada-skin-image-three-from-a-series-of-twelve-2012.jpg",
+        "title": "Skin, Image Three",
+        "year": "2012",
+        "credit": "© Tomoko Sawada / ROSEGALLERY",
+        "source": "https://www.rosegallery.net/artists/54-tomoko-sawada/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/35cdee84d48429ae2796085d06a0879bj/rosegallery-tomoko-sawada-sign-tomato-ketchup-2012.jpg",
+        "title": "Sign (Tomato Ketchup)",
+        "year": "2012",
+        "credit": "© Tomoko Sawada / ROSEGALLERY",
+        "source": "https://www.rosegallery.net/artists/54-tomoko-sawada/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/3bb02ea51d44deee4958710250e96be0j/rosegallery-tomoko-sawada-early-days-1997.jpg",
+        "title": "Early Days",
+        "year": "1997",
+        "credit": "© Tomoko Sawada / ROSEGALLERY",
+        "source": "https://www.rosegallery.net/artists/54-tomoko-sawada/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/124483b17dbb1e89afac8ef3d1b9f2a7j/rosegallery-tomoko-sawada-skin-image-twelve-from-a-series-of-twelve-2012.jpg",
+        "title": "Skin, Image Twelve",
+        "year": "2012",
+        "credit": "© Tomoko Sawada / ROSEGALLERY",
+        "source": "https://www.rosegallery.net/artists/54-tomoko-sawada/works/"
+      },
+      {
+        "src": "https://static-assets.artlogic.net/w_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/rosegallery/images/view/5dd2b4dea78d823274d6aaedb8d59413j/rosegallery-tomoko-sawada-sign-yellow-mustard-2012.jpg",
+        "title": "Sign (Yellow Mustard)",
+        "year": "2012",
+        "credit": "© Tomoko Sawada / ROSEGALLERY",
+        "source": "https://www.rosegallery.net/artists/54-tomoko-sawada/works/"
+      }
+    ],
+    "links": [
+      {
+        "label": "ROSEGALLERY",
+        "url": "https://www.rosegallery.net/artists/54-tomoko-sawada/works/"
+      }
+    ],
+    "source_note": "사진 출처: ROSEGALLERY (rosegallery.net)"
+  },
+  "literature": {
+    "kind": "오늘의 시 · 외국 시",
+    "form": "poem",
+    "title": "자기 심리 기록 (Autopsicografia)",
+    "author": "페르난두 페소아 Fernando Pessoa",
+    "author_years": "1888–1935",
+    "year": "1931년 씀, 1932년 발표",
+    "original": "O poeta é um fingidor.\nFinge tão completamente\nQue chega a fingir que é dor\nA dor que deveras sente.\n\nE os que lêem o que escreve,\nNa dor lida sentem bem,\nNão as duas que ele teve,\nMas só a que eles não têm.\n\nE assim nas calhas de roda\nGira, a entreter a razão,\nEsse comboio de corda\nQue se chama coração.",
+    "text": "시인은 꾸미는 사람.\n어찌나 완벽하게 꾸미는지\n정말로 느끼는 아픔마저\n아픔인 척 꾸미기에 이른다.\n\n그리고 그가 쓴 것을 읽는 이들은\n읽힌 아픔 속에서 분명히 느낀다,\n그가 겪은 두 아픔이 아니라\n오직 그들에게 없는 아픔을.\n\n그렇게 둥근 궤도 위를\n이성을 즐겁게 하며 돌고 도는,\n태엽 감은 장난감 기차,\n그 이름은 마음.",
+    "source_note": "포르투갈어 원작, 잡지 『프레젠사』에 발표. 원작과 번역 모두 저작권 보호 기간이 끝났어요. 번역 Claude.",
+    "notes": [
+      "페소아는 리스본의 회사에서 번역 일을 하며 평생 조용히 살았어요. 그런데 서랍 속에서 수십 개의 다른 이름으로 쓴 시가 쏟아져 나왔어요. 이름마다 생일, 성격, 문체가 달랐어요.",
+      "첫 연: 시인은 꾸미는 사람이지만, 진짜 아픔까지 '꾸밀' 만큼 완벽하게 꾸며요. 거짓말이 아니라, 아픔을 한 번 더 만들어서 글로 옮긴다는 뜻이에요.",
+      "둘째 연이 묘해요. 독자가 느끼는 건 시인의 진짜 아픔도, 꾸민 아픔도 아니라 '자기들에게 없는' 세 번째 아픔이에요. 시를 읽는다는 건 남의 아픔을 빌려 입는 일이에요.",
+      "오늘 TV의 사와다 도모코는 사진 속에서 수백 명의 다른 여자가 돼요. 수십 개의 이름으로 쓴 페소아처럼, 꾸며서 오히려 진짜에 가까워지는 사람들이에요."
+    ],
+    "question": "내가 다른 이름으로 한 편의 글을 쓴다면, 그 사람은 어떤 사람일까요? 이름부터 지어 보세요.",
+    "term": {
+      "word": "이명(異名, heteronym)",
+      "meaning": "필명과 달리, 이름뿐 아니라 성격과 삶과 문체까지 따로 가진 '다른 작가'. 페소아는 알베르투 카에이루, 리카르두 레이스, 알바루 드 캄푸스 등 여러 이명으로 시를 썼어요."
+    },
+    "further": [
+      {
+        "title": "『불안의 책』",
+        "author": "페르난두 페소아",
+        "why": "회계 보조원 '베르나르두 소아르스'라는 이름으로 쓴 짧은 글 모음. 하루 한 쪽씩 읽기 좋아요."
+      },
+      {
+        "title": "『양 떼를 지키는 사람』",
+        "author": "알베르투 카에이루 (페소아)",
+        "why": "생각하지 않고 '보기만' 하자는 목동 시인. 페소아의 가장 맑은 얼굴이에요."
+      },
+      {
+        "title": "『ID400』",
+        "author": "사와다 도모코",
+        "why": "오늘의 사진가를 세상에 알린 첫 작품. 400장을 한꺼번에 보면 이상한 기분이 들어요."
+      }
+    ]
+  }
+}
