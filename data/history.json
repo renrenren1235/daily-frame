@@ -151,6 +151,14 @@
       "group": "quiet",
       "literature": "소로 『월든』 (한 대목)",
       "lit_category": "prose"
+    },
+    {
+      "date": "2026-12-31",
+      "issue": 20,
+      "photographer": "Nobuyoshi Araki",
+      "group": "provoke",
+      "literature": "우탁 「탄로가」 두 수",
+      "lit_category": "korean_poem"
     }
   ]
 }
