@@ -159,6 +159,14 @@
       "group": "provoke",
       "literature": "우탁 「탄로가」 두 수",
       "lit_category": "korean_poem"
+    },
+    {
+      "date": "2027-01-01",
+      "issue": 21,
+      "photographer": "Sohei Nishino",
+      "group": "staged",
+      "literature": "『논어』 학이 1장 · 위정 4장",
+      "lit_category": "classic"
     }
   ]
 }
