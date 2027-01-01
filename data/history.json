@@ -167,6 +167,14 @@
       "group": "staged",
       "literature": "『논어』 학이 1장 · 위정 4장",
       "lit_category": "classic"
+    },
+    {
+      "date": "2027-01-02",
+      "issue": 22,
+      "photographer": "Mika Ninagawa",
+      "group": "quiet",
+      "literature": "랭보 「모음」 + 공감각",
+      "lit_category": "concept"
     }
   ]
 }
